@@ -6,14 +6,15 @@ const menu=$('.menu-toggle'),nav=$('#site-nav');
 if(menu){menu.hidden=false;menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));menu.setAttribute('aria-label',open?'메뉴 닫기':'메뉴 열기');});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('open'))menu.click();});}
 
 const narrow=window.matchMedia('(max-width:700px)');
-for(const panel of document.querySelectorAll('.author-menu,.reading-settings'))panel.open=!narrow.matches;
-narrow.addEventListener('change',()=>{for(const panel of document.querySelectorAll('.author-menu,.reading-settings'))panel.open=!narrow.matches;});
-document.addEventListener('keydown',e=>{if(e.key==='Escape')for(const panel of document.querySelectorAll('.chapter-menu,.reading-settings,.author-menu'))if(narrow.matches&&panel.open){panel.open=false;panel.querySelector('summary')?.focus();}});
+for(const panel of document.querySelectorAll('.reading-settings'))panel.open=!narrow.matches;
+narrow.addEventListener('change',()=>{for(const panel of document.querySelectorAll('.reading-settings'))panel.open=!narrow.matches;});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')for(const panel of document.querySelectorAll('.chapter-menu,.reading-settings'))if(narrow.matches&&panel.open){panel.open=false;panel.querySelector('summary')?.focus();}});
 const catalog=$('.catalog-page');
 if(catalog){
   const params=new URLSearchParams(location.search);
-  // Filter groups mirror the data-filter-group attributes; each name is also the data-* key on the catalogue rows.
-  const filters={tradition:params.get('tradition')||'all',issuer:params.get('issuer')||'all'};
+  const filterLinks=[...catalog.querySelectorAll('[data-filter-group="tradition"] a')];
+  const requestedTradition=params.get('tradition');
+  let tradition=filterLinks.some(link=>link.dataset.filter===requestedTradition)?requestedTradition:'all';
   const input=$('#q');input.value=params.get('q')||'';const rows=[...document.querySelectorAll('.catalog-row')];
   const metadata=new Map(rows.map(row=>[row.dataset.work,norm(row.dataset.search)]));
   let bodyIndex=null,bodyRequest=null,bodyFailed=false;
@@ -59,18 +60,16 @@ if(catalog){
   const refresh=(update=true)=>{
     let total=0;const q=norm(input.value.trim());const generation=++searchGeneration;
     const loading=Boolean(q&&!bodyIndex&&!bodyFailed);
-    for(const row of rows){const visible=Object.entries(filters).every(([g,v])=>v==='all'||row.dataset[g]===v)&&(!q||(bodyIndex||metadata).get(row.dataset.work).includes(q));row.hidden=!visible;if(visible)total++;showPassageMatch(row,q,generation);}
-    // Issuer and tradition headings follow their works: a heading with no visible work is hidden.
-    for(const group of document.querySelectorAll('.author-group'))group.hidden=!group.querySelector('.catalog-row:not([hidden])');
-    for(const group of document.querySelectorAll('.corpus-group'))group.hidden=!group.querySelector('.author-group:not([hidden])');
+    for(const row of rows){const visible=(tradition==='all'||row.dataset.tradition===tradition)&&(!q||(bodyIndex||metadata).get(row.dataset.work).includes(q));row.hidden=!visible;if(visible)total++;showPassageMatch(row,q,generation);}
+    for(const group of document.querySelectorAll('.corpus-group'))group.hidden=!group.querySelector('.catalog-row:not([hidden])');
     $('.catalog-results').setAttribute('aria-busy',String(loading));
-    $('.result-count').textContent=loading?'본문 검색 중…':total+'편'+(q&&bodyFailed?' · 문헌 정보 검색 결과입니다. 본문 검색을 불러오지 못했습니다.':'');$('#selected-author').textContent=filters.issuer==='all'?'전체':filters.issuer;$('.empty-result').hidden=loading||total!==0;
-    document.querySelectorAll('[data-filter-group] a').forEach(a=>{const group=a.closest('[data-filter-group]').dataset.filterGroup;a.setAttribute('aria-current',String(a.dataset.filter===filters[group]));});
-    if(update){const p=new URLSearchParams();if(input.value.trim())p.set('q',input.value.trim());for(const [g,v] of Object.entries(filters))if(v!=='all')p.set(g,v);history.replaceState(null,'',location.pathname+(p.size?'?'+p:''));}
+    $('.result-count').textContent=loading?'본문 검색 중…':total+'편'+(q&&bodyFailed?' · 문헌 정보 검색 결과입니다. 본문 검색을 불러오지 못했습니다.':'');$('.empty-result').hidden=loading||total!==0;
+    for(const link of filterLinks)link.setAttribute('aria-current',String(link.dataset.filter===tradition));
+    if(update){const p=new URLSearchParams();if(input.value.trim())p.set('q',input.value.trim());if(tradition!=='all')p.set('tradition',tradition);history.replaceState(null,'',location.pathname+(p.size?'?'+p:''));}
     if(loading)loadBodyIndex();
   };
   input.addEventListener('input',()=>{bodyFailed=false;refresh();});$('.search').addEventListener('submit',e=>{e.preventDefault();bodyFailed=false;refresh();live($('.result-count').textContent);});
-  document.querySelectorAll('[data-filter-group] a').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();const group=a.closest('[data-filter-group]').dataset.filterGroup;filters[group]=a.dataset.filter;if(group==='issuer'&&narrow.matches){const panel=a.closest('details');if(panel)panel.open=false;}refresh();}));
+  for(const link of filterLinks)link.addEventListener('click',e=>{e.preventDefault();tradition=link.dataset.filter;refresh();});
   refresh(false);
 }
 

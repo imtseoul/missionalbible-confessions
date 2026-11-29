@@ -1,19 +1,16 @@
 {
   "schema_version": "confessions-library-1",
-  "release_id": "public-0.6",
+  "release_id": "public-0.7",
   "publication_status": "public_review_edition",
   "site_name": "종교개혁 시대 신앙고백 문헌",
-  "complete_works": 11,
+  "complete_works": 10,
   "complete_scopes": 0,
-  "work_count": 11,
-  "passage_count": 1097,
+  "work_count": 10,
+  "passage_count": 1087,
   "traditions": {
     "lutheran": "루터파",
     "reformed": "개혁파",
-    "anglican": "성공회",
-    "anabaptist": "재세례파",
-    "catholic": "로마 가톨릭",
-    "orthodox": "동방 정교회"
+    "anglican": "성공회"
   },
   "works": [
     {
@@ -33,14 +30,14 @@
       "source_language": "en",
       "html_path": "works/wsc/index.html",
       "json_path": "data/works/wsc.json",
-      "fixed_html_path": "releases/public-0.6/works/wsc/index.html",
+      "fixed_html_path": "releases/public-0.7/works/wsc/index.html",
       "aliases": [
         "소요리문답",
         "Westminster Shorter Catechism",
         "Shorter Catechism"
       ],
       "passage_count": 108,
-      "json_sha256": "e837c03a0e522f8f0108f47eac2cab2cf24136fc27efde0f83c009769736f6c7"
+      "json_sha256": "6e0c84f27864a07dcb094bd7a4ef33a7d77c5ae191b932217bb2f64b7fb22582"
     },
     {
       "id": "hc",
@@ -59,14 +56,14 @@
       "source_language": "de",
       "html_path": "works/hc/index.html",
       "json_path": "data/works/hc.json",
-      "fixed_html_path": "releases/public-0.6/works/hc/index.html",
+      "fixed_html_path": "releases/public-0.7/works/hc/index.html",
       "aliases": [
         "하이델베르크 요리문답",
         "Heidelberger Katechismus",
         "Heidelberg Catechism"
       ],
       "passage_count": 129,
-      "json_sha256": "b911279179d39f28784190c0eec9e1a4919854bd1e4a822427986d5a24a24e46"
+      "json_sha256": "2b0edab9462ee6680a8223ac805633a24f1782f8f4d99fcf9f3e2f7cf8d17c3e"
     },
     {
       "id": "cd",
@@ -85,7 +82,7 @@
       "source_language": "lat",
       "html_path": "works/cd/index.html",
       "json_path": "data/works/cd.json",
-      "fixed_html_path": "releases/public-0.6/works/cd/index.html",
+      "fixed_html_path": "releases/public-0.7/works/cd/index.html",
       "aliases": [
         "도르트 신조",
         "도르트 교회법",
@@ -94,7 +91,7 @@
         "Iudicium Synodi Nationalis"
       ],
       "passage_count": 94,
-      "json_sha256": "396e365009dd2393f3a7305f518a423b944694098634022717c45e5d8fca2a21"
+      "json_sha256": "4e468476194ee2b87c3573483381745842df614afce1e192127a10ab09bb7139"
     },
     {
       "id": "ca",
@@ -113,14 +110,14 @@
       "source_language": "lat",
       "html_path": "works/ca/index.html",
       "json_path": "data/works/ca.json",
-      "fixed_html_path": "releases/public-0.6/works/ca/index.html",
+      "fixed_html_path": "releases/public-0.7/works/ca/index.html",
       "aliases": [
         "아우구스타나",
         "Confessio Augustana",
         "Augsburg Confession"
       ],
       "passage_count": 99,
-      "json_sha256": "c5737cb1cbfa5068f0d8140e35fbb877708a627f285669f9de132e8eed273131"
+      "json_sha256": "9e6e44c7e2da5e04d809e14db295ff4c25859625879eba90859bb5403d28cd67"
     },
     {
       "id": "cb",
@@ -139,7 +136,7 @@
       "source_language": "fr",
       "html_path": "works/cb/index.html",
       "json_path": "data/works/cb.json",
-      "fixed_html_path": "releases/public-0.6/works/cb/index.html",
+      "fixed_html_path": "releases/public-0.7/works/cb/index.html",
       "aliases": [
         "벨기에 신앙고백",
         "Confessio Belgica",
@@ -147,7 +144,7 @@
         "Confession de Foi des Pays-Bas"
       ],
       "passage_count": 38,
-      "json_sha256": "8adcace0ab90213bf5ebf71a131bec2cf7ef5bd1c3c24747d30c498190616755"
+      "json_sha256": "eced2cbcbaf50f44246422593a7d899df8e7ac576c1f4f4f6223633ce4274d80"
     },
     {
       "id": "chp",
@@ -166,7 +163,7 @@
       "source_language": "lat",
       "html_path": "works/chp/index.html",
       "json_path": "data/works/chp.json",
-      "fixed_html_path": "releases/public-0.6/works/chp/index.html",
+      "fixed_html_path": "releases/public-0.7/works/chp/index.html",
       "aliases": [
         "제2 스위스 신앙고백",
         "후기 스위스 신앙고백",
@@ -174,7 +171,7 @@
         "Second Helvetic Confession"
       ],
       "passage_count": 149,
-      "json_sha256": "29ff575b374dca7f2ace07b20983adb55894f79218ef178a1ac2011b7d3d2734"
+      "json_sha256": "6f5f4f16ca353d260abc659250347006a50318625ec30fa2a29a65c0d9f3d8aa"
     },
     {
       "id": "wcf",
@@ -193,14 +190,14 @@
       "source_language": "en",
       "html_path": "works/wcf/index.html",
       "json_path": "data/works/wcf.json",
-      "fixed_html_path": "releases/public-0.6/works/wcf/index.html",
+      "fixed_html_path": "releases/public-0.7/works/wcf/index.html",
       "aliases": [
         "웨스트민스터 신앙고백서",
         "Westminster Confession of Faith",
         "Westminster Confession"
       ],
       "passage_count": 173,
-      "json_sha256": "2abff6745589245bf1c787086f120ee2ccff83fb60b418cf3e33ed524c9e0676"
+      "json_sha256": "4c5ccab2faee67bccf137fe17e74a4e6c8639306a6d07e08c0442cfce55b1ebb"
     },
     {
       "id": "wlc",
@@ -219,14 +216,14 @@
       "source_language": "en",
       "html_path": "works/wlc/index.html",
       "json_path": "data/works/wlc.json",
-      "fixed_html_path": "releases/public-0.6/works/wlc/index.html",
+      "fixed_html_path": "releases/public-0.7/works/wlc/index.html",
       "aliases": [
         "대요리문답",
         "Westminster Larger Catechism",
         "Larger Catechism"
       ],
       "passage_count": 198,
-      "json_sha256": "bfde73b327e8491d79de49c43ceef1d7e6018bf912d6c68989dea7313339f09d"
+      "json_sha256": "189e1463edeb099cf4ba4a3582daf290fa9e4274e40cc1479fd7d4bfeb5e6053"
     },
     {
       "id": "a39",
@@ -245,7 +242,7 @@
       "source_language": "en",
       "html_path": "works/a39/index.html",
       "json_path": "data/works/a39.json",
-      "fixed_html_path": "releases/public-0.6/works/a39/index.html",
+      "fixed_html_path": "releases/public-0.7/works/a39/index.html",
       "aliases": [
         "39개조",
         "39개 신조",
@@ -254,7 +251,7 @@
         "Articles of Religion"
       ],
       "passage_count": 41,
-      "json_sha256": "7ed5965d0c0fa5ae250f68810a4995e169222d590cb33fc74bb999be01bb6008"
+      "json_sha256": "97d5e97c84b2cef3a7f30a6e4143a621892b8bd59c1a988057d69c0eacb08d6a"
     },
     {
       "id": "lsc",
@@ -273,7 +270,7 @@
       "source_language": "de",
       "html_path": "works/lsc/index.html",
       "json_path": "data/works/lsc.json",
-      "fixed_html_path": "releases/public-0.6/works/lsc/index.html",
+      "fixed_html_path": "releases/public-0.7/works/lsc/index.html",
       "aliases": [
         "소교리문답",
         "소요리문답",
@@ -282,42 +279,14 @@
         "Enchiridion"
       ],
       "passage_count": 58,
-      "json_sha256": "31bb6703b13aaef164e28b6aa4d694fcfedf1d6945539865ba0bc1a2f30a4af4"
-    },
-    {
-      "id": "sch",
-      "title": "슐라이트하임 신앙고백",
-      "display_title": "슐라이트하임 신앙고백",
-      "original_title": "Brüderliche vereynigung etzlicher kinder Gottes / ſiben Artickel betreffend.",
-      "issuer": "슐라이트하임에 모인 재세례파 형제들",
-      "year": 1527,
-      "tradition": "anabaptist",
-      "language": "de",
-      "abbreviation": "SCH",
-      "reference_scheme": "article",
-      "expected_units": 10,
-      "coverage": "complete",
-      "scope": "표제, 머리 편지와 조항 목록, 일곱 조항, 맺는 편지와 끝맺음",
-      "source_language": "de",
-      "html_path": "works/sch/index.html",
-      "json_path": "data/works/sch.json",
-      "fixed_html_path": "releases/public-0.6/works/sch/index.html",
-      "aliases": [
-        "슐라이트하임 조항",
-        "형제의 연합",
-        "Schleitheimer Artikel",
-        "Schleitheim Confession",
-        "Brüderliche Vereinigung"
-      ],
-      "passage_count": 10,
-      "json_sha256": "f36a6c6a523061e40aef03ef06de05123234e3b5d12b247b21f9807eb0f6fe73"
+      "json_sha256": "fddf009352c3ed2baacaebeaa3e3801a9ac8ad58934149e5111ad3e5ecab097d"
     }
   ],
   "passage_index": {
     "schema_version": "confessions-passages-compact-1",
     "path": "data/passages.jsonl",
     "scope": "main_works",
-    "passage_count": 1097,
+    "passage_count": 1087,
     "fields": [
       "work_id",
       "work_json_path",
@@ -340,12 +309,12 @@
     ],
     "detail_source": "work_json_path",
     "detail_key": "work_passage_id",
-    "sha256": "c14f55a90c33bed06dcd96de419e60c5f99da6912c6c67a9d8d3de3c77b15433"
+    "sha256": "6846ed1c9a861bf9aea44d131caa02003940ad1c0a38abf8a2fc0f3aaefa86c7"
   },
   "search_index": {
     "schema_version": "confessions-search-1",
     "path": "data/search.json",
-    "sha256": "bab2b73813018e0b357e2160add64caf321114a46e64f9b2b743c4d726fd1468"
+    "sha256": "ccddb696560df9dc7b650e192072c3d2d9e9e2a07a5ac6a3315766d3243a9d70"
   },
   "base_url": "https://confessions.missionalbible.org/"
 }
