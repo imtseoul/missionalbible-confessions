@@ -56,16 +56,10 @@
 .comparison-question { margin-bottom: 8px; color: var(--muted); font-size: 15px; }
 .comparison-sources .comparison-relation { margin: 8px 0; }
 .comparison-explanation { margin-top: 8px; font-weight: 700; }
-.comparison-reception { display: flex; gap: 8px; margin-top: 8px; color: var(--muted); font-size: 14px; }
-.comparison-reception-label { flex: none; font-weight: 600; }
-.comparison-reception-entries { display: flex; flex-wrap: wrap; gap: 2px 12px; min-width: 0; }
-.comparison-reception a { color: var(--ink); }
 .comparison-summary { margin-bottom: 8px; }
 .comparison-summary-label { margin-inline-end: 8px; color: var(--muted); font-size: 14px; }
 .comparison-message { margin-block: 8px 16px; }
 @media (max-width: 700px) {
   .doctrine-comparison { padding-top: 32px; }
   .comparison-intro { margin-bottom: 24px; }
-  .comparison-reception { display: block; }
-  .comparison-reception-entries { display: grid; margin-top: 2px; }
 }

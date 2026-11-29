@@ -57,7 +57,7 @@ function sourceWork(path) {
   return /^\/works\/([a-z0-9-]+)\/index\.html#p-[a-zA-Z0-9.-]+$/u.exec(path)?.[1];
 }
 
-function renderSource(reference, showRelation, sourceOrigin, receptionByWork) {
+function renderSource(reference, showRelation, sourceOrigin) {
   const row = node('li');
   const link = node('a', reference.label);
   link.href = sourceOrigin + reference.path;
@@ -77,25 +77,10 @@ function renderSource(reference, showRelation, sourceOrigin, receptionByWork) {
     }
     row.append(node('p', reference.explanation, 'comparison-explanation'));
   }
-  const work = sourceWork(reference.path);
-  const reception = receptionByWork[work];
-  if (reception?.length) {
-    const note = node('p', '', 'comparison-reception');
-    const entries = node('span', '', 'comparison-reception-entries');
-    for (const { church, role, url } of reception) {
-      const entry = node('span');
-      const evidence = node('a', church);
-      evidence.href = url;
-      entry.append(evidence, ` (${role})`);
-      entries.append(entry, ' ');
-    }
-    note.append(node('span', '수용 사례', 'comparison-reception-label'), ' ', entries);
-    row.append(note);
-  }
   return row;
 }
 
-function renderTopic(topic, example, sourceOrigin, receptionByWork) {
+function renderTopic(topic, example, sourceOrigin) {
   const section = node('section', '', 'comparison-topic');
   section.append(node('h3', topic.name), node('p', topic.scope, 'comparison-topic-scope'));
   if (example) {
@@ -105,7 +90,7 @@ function renderTopic(topic, example, sourceOrigin, receptionByWork) {
     section.append(node('p', relation, 'comparison-relation'), node('p', example.explanation));
   }
   const sources = node('ul', '', 'comparison-sources');
-  sources.append(...topic.references.map(reference => renderSource(reference, false, sourceOrigin, receptionByWork)));
+  sources.append(...topic.references.map(reference => renderSource(reference, false, sourceOrigin)));
   section.append(sources);
   return section;
 }
@@ -135,7 +120,6 @@ export function installComparison({ requestComparison, sourceOrigin = '' } = {})
   const status = document.getElementById('comparison-status');
   const topics = JSON.parse(document.getElementById('comparison-data').textContent);
   const judgments = JSON.parse(document.getElementById('comparison-judgments').textContent);
-  const receptionByWork = JSON.parse(document.getElementById('comparison-reception').textContent);
   const submit = form.querySelector('button[type="submit"]');
   const endpoint = form.dataset.api;
   const availableWorks = new Set(form.dataset.works.split(','));
@@ -191,7 +175,7 @@ export function installComparison({ requestComparison, sourceOrigin = '' } = {})
       title = '관련 조항을 찾지 못했습니다';
       nodes.push(node('p', '문장을 한 가지 주장으로 줄이거나 비교할 교리 용어를 넣어 보세요.'));
     }
-    nodes.push(...match.topics.map(topic => renderTopic(topic, match.example, sourceOrigin, receptionByWork)));
+    nodes.push(...match.topics.map(topic => renderTopic(topic, match.example, sourceOrigin)));
     show(title, nodes, '관련 주제 ' + match.topics.length + '개');
   }
 
@@ -207,13 +191,13 @@ export function installComparison({ requestComparison, sourceOrigin = '' } = {})
     if (result.sources.length) {
       const sources = node('ul', '', 'comparison-sources');
       sources.append(...result.sources.map(reference =>
-        renderSource(reference, result.verdict === 'varies', sourceOrigin, receptionByWork)));
+        renderSource(reference, result.verdict === 'varies', sourceOrigin)));
       nodes.push(sources);
     }
     if (result.relatedSources?.length) {
       const sources = node('ul', '', 'comparison-sources');
       sources.append(...result.relatedSources.map(reference =>
-        renderSource(reference, false, sourceOrigin, receptionByWork)));
+        renderSource(reference, false, sourceOrigin)));
       nodes.push(node('h3', '참고 조항'), sources);
     }
     const verdict = verdicts[result.verdict];
