@@ -36,18 +36,19 @@
   "verified": "2026-10-21",
   "translation_credit": "Claude (Anthropic) 원어 직접 번역",
   "translation_date": "2026-10-21",
+  "review_file": "data/cb/revalidation-20261203.json",
   "tradition_label": "개혁파",
   "language_label": "프랑스어",
   "coverage_label": "전문",
   "coverage": "complete",
-  "release_id": "public-0.9",
+  "release_id": "public-0.10",
   "source_language": "fr",
   "source_kind": "printed_confession_text",
   "human_reviewed": false,
   "translation_method": "인쇄면과 대조한 원어 본문에서 직접 번역",
   "html_path": "works/cb/index.html",
   "json_path": "data/works/cb.json",
-  "fixed_html_path": "releases/public-0.9/works/cb/index.html",
+  "fixed_html_path": "releases/public-0.10/works/cb/index.html",
   "source_profile": "cb-schaff1877-djvu-1",
   "base_witness": {
     "id": "schaff1877",
@@ -137,7 +138,7 @@
       ],
       "work_passage_id": "cb:title",
       "html_path": "works/cb/index.html#p-title",
-      "fixed_html_path": "releases/public-0.9/works/cb/index.html#p-title",
+      "fixed_html_path": "releases/public-0.10/works/cb/index.html#p-title",
       "alignment_revision": "sha256:79897550b51a9513ffcce6f2e36618c089f2200db674bcb730d33c0caa3aaaf1",
       "review_state": {
         "human_reviewed": false,
@@ -147,6 +148,16 @@
           "source_revision": "sha256:951ebe3098b55a30d65bddc89a180c33610b275c9cb6904c70cd319761c95572",
           "translation_revision": "sha256:51cd32dceca0a4d3a287171c764115f8d30ff2cf8044836648907d057665e0af",
           "alignment_revision": "sha256:79897550b51a9513ffcce6f2e36618c089f2200db674bcb730d33c0caa3aaaf1"
+        },
+        "scoped_ai_review": {
+          "id": "ai-meaning-review-20261203-cb",
+          "scope": "공개 원문과 한국어 번역의 의미 대응",
+          "date": "2026-12-03",
+          "targets": {
+            "source_revision": "sha256:951ebe3098b55a30d65bddc89a180c33610b275c9cb6904c70cd319761c95572",
+            "translation_revision": "sha256:51cd32dceca0a4d3a287171c764115f8d30ff2cf8044836648907d057665e0af",
+            "alignment_revision": "sha256:79897550b51a9513ffcce6f2e36618c089f2200db674bcb730d33c0caa3aaaf1"
+          }
         }
       },
       "rights": {
@@ -161,9 +172,9 @@
         "reference": "title",
         "display_reference": "CB title",
         "edition": "1580년 공인 사본에 1619년 도르트 총회의 개정을 더한 프랑스어 본문. Philip Schaff, Bibliotheca Symbolica Ecclesiae Universalis. The Creeds of Christendom, III권(New York: Harper & Brothers, 1877; 제3판 1882), 383-436쪽. 증거 구절은 Schaff가 프랑스어 본문에 각주로 단 성경 참조이며, 증거 구절 번호는 조항마다 1부터 이어지는 번호다(Schaff의 각주 번호는 쪽마다 새로 시작한다).",
-        "release": "public-0.9",
+        "release": "public-0.10",
         "translation_revision": "sha256:51cd32dceca0a4d3a287171c764115f8d30ff2cf8044836648907d057665e0af",
-        "fixed_path": "releases/public-0.9/works/cb/index.html#p-title"
+        "fixed_path": "releases/public-0.10/works/cb/index.html#p-title"
       }
     },
     {
@@ -522,7 +533,7 @@
       ],
       "work_passage_id": "cb:1",
       "html_path": "works/cb/index.html#p-1",
-      "fixed_html_path": "releases/public-0.9/works/cb/index.html#p-1",
+      "fixed_html_path": "releases/public-0.10/works/cb/index.html#p-1",
       "alignment_revision": "sha256:46ddcb92a174f879376aa72bccccc40204185915c3719b5dcfedd9174ca351ed",
       "review_state": {
         "human_reviewed": false,
@@ -532,6 +543,16 @@
           "source_revision": "sha256:e168394308e9acaa97c52bccc68cf78b2938fe848061d4467c14aeb19453a8a6",
           "translation_revision": "sha256:2e6ec24fb6ba676716e8cc21ed582d1e678bcfbeab9c524700d4e339aae34f11",
           "alignment_revision": "sha256:46ddcb92a174f879376aa72bccccc40204185915c3719b5dcfedd9174ca351ed"
+        },
+        "scoped_ai_review": {
+          "id": "ai-meaning-review-20261203-cb",
+          "scope": "공개 원문과 한국어 번역의 의미 대응",
+          "date": "2026-12-03",
+          "targets": {
+            "source_revision": "sha256:e168394308e9acaa97c52bccc68cf78b2938fe848061d4467c14aeb19453a8a6",
+            "translation_revision": "sha256:2e6ec24fb6ba676716e8cc21ed582d1e678bcfbeab9c524700d4e339aae34f11",
+            "alignment_revision": "sha256:46ddcb92a174f879376aa72bccccc40204185915c3719b5dcfedd9174ca351ed"
+          }
         }
       },
       "rights": {
@@ -546,9 +567,9 @@
         "reference": "1",
         "display_reference": "CB 1",
         "edition": "1580년 공인 사본에 1619년 도르트 총회의 개정을 더한 프랑스어 본문. Philip Schaff, Bibliotheca Symbolica Ecclesiae Universalis. The Creeds of Christendom, III권(New York: Harper & Brothers, 1877; 제3판 1882), 383-436쪽. 증거 구절은 Schaff가 프랑스어 본문에 각주로 단 성경 참조이며, 증거 구절 번호는 조항마다 1부터 이어지는 번호다(Schaff의 각주 번호는 쪽마다 새로 시작한다).",
-        "release": "public-0.9",
+        "release": "public-0.10",
         "translation_revision": "sha256:2e6ec24fb6ba676716e8cc21ed582d1e678bcfbeab9c524700d4e339aae34f11",
-        "fixed_path": "releases/public-0.9/works/cb/index.html#p-1"
+        "fixed_path": "releases/public-0.10/works/cb/index.html#p-1"
       }
     },
     {
@@ -941,7 +962,7 @@
       ],
       "work_passage_id": "cb:2",
       "html_path": "works/cb/index.html#p-2",
-      "fixed_html_path": "releases/public-0.9/works/cb/index.html#p-2",
+      "fixed_html_path": "releases/public-0.10/works/cb/index.html#p-2",
       "alignment_revision": "sha256:6d2456198557166fc95cd3a15a9e48a8465e2258499047655d7bda046cfd77f7",
       "review_state": {
         "human_reviewed": false,
@@ -951,6 +972,16 @@
           "source_revision": "sha256:7377c9eb486a93a7009327393d0f4c5cdeb6a4166b6e55e272df73c28dcad050",
           "translation_revision": "sha256:5c463bb4657c36c564a2780b42912e1cf6296ed7aec748f7bc5264fcef8c5bea",
           "alignment_revision": "sha256:6d2456198557166fc95cd3a15a9e48a8465e2258499047655d7bda046cfd77f7"
+        },
+        "scoped_ai_review": {
+          "id": "ai-meaning-review-20261203-cb",
+          "scope": "공개 원문과 한국어 번역의 의미 대응",
+          "date": "2026-12-03",
+          "targets": {
+            "source_revision": "sha256:7377c9eb486a93a7009327393d0f4c5cdeb6a4166b6e55e272df73c28dcad050",
+            "translation_revision": "sha256:5c463bb4657c36c564a2780b42912e1cf6296ed7aec748f7bc5264fcef8c5bea",
+            "alignment_revision": "sha256:6d2456198557166fc95cd3a15a9e48a8465e2258499047655d7bda046cfd77f7"
+          }
         }
       },
       "rights": {
@@ -965,9 +996,9 @@
         "reference": "2",
         "display_reference": "CB 2",
         "edition": "1580년 공인 사본에 1619년 도르트 총회의 개정을 더한 프랑스어 본문. Philip Schaff, Bibliotheca Symbolica Ecclesiae Universalis. The Creeds of Christendom, III권(New York: Harper & Brothers, 1877; 제3판 1882), 383-436쪽. 증거 구절은 Schaff가 프랑스어 본문에 각주로 단 성경 참조이며, 증거 구절 번호는 조항마다 1부터 이어지는 번호다(Schaff의 각주 번호는 쪽마다 새로 시작한다).",
-        "release": "public-0.9",
+        "release": "public-0.10",
         "translation_revision": "sha256:5c463bb4657c36c564a2780b42912e1cf6296ed7aec748f7bc5264fcef8c5bea",
-        "fixed_path": "releases/public-0.9/works/cb/index.html#p-2"
+        "fixed_path": "releases/public-0.10/works/cb/index.html#p-2"
       }
     },
     {
@@ -1283,7 +1314,7 @@
       ],
       "work_passage_id": "cb:3",
       "html_path": "works/cb/index.html#p-3",
-      "fixed_html_path": "releases/public-0.9/works/cb/index.html#p-3",
+      "fixed_html_path": "releases/public-0.10/works/cb/index.html#p-3",
       "alignment_revision": "sha256:a8b3e5aca94944edbf0fc759bc0c5e91c0fa72ad3a17d0696ec9cc3c1ae102e5",
       "review_state": {
         "human_reviewed": false,
@@ -1293,6 +1324,16 @@
           "source_revision": "sha256:88dbe65b0216a150340f585766e2e848faba986f5ec1ae74de00fc1caa857c67",
           "translation_revision": "sha256:24cfc6976dcfc1db69e836a38bc1949b1bf7851997d9e48330aacbc31a8baec2",
           "alignment_revision": "sha256:a8b3e5aca94944edbf0fc759bc0c5e91c0fa72ad3a17d0696ec9cc3c1ae102e5"
+        },
+        "scoped_ai_review": {
+          "id": "ai-meaning-review-20261203-cb",
+          "scope": "공개 원문과 한국어 번역의 의미 대응",
+          "date": "2026-12-03",
+          "targets": {
+            "source_revision": "sha256:88dbe65b0216a150340f585766e2e848faba986f5ec1ae74de00fc1caa857c67",
+            "translation_revision": "sha256:24cfc6976dcfc1db69e836a38bc1949b1bf7851997d9e48330aacbc31a8baec2",
+            "alignment_revision": "sha256:a8b3e5aca94944edbf0fc759bc0c5e91c0fa72ad3a17d0696ec9cc3c1ae102e5"
+          }
         }
       },
       "rights": {
@@ -1307,9 +1348,9 @@
         "reference": "3",
         "display_reference": "CB 3",
         "edition": "1580년 공인 사본에 1619년 도르트 총회의 개정을 더한 프랑스어 본문. Philip Schaff, Bibliotheca Symbolica Ecclesiae Universalis. The Creeds of Christendom, III권(New York: Harper & Brothers, 1877; 제3판 1882), 383-436쪽. 증거 구절은 Schaff가 프랑스어 본문에 각주로 단 성경 참조이며, 증거 구절 번호는 조항마다 1부터 이어지는 번호다(Schaff의 각주 번호는 쪽마다 새로 시작한다).",
-        "release": "public-0.9",
+        "release": "public-0.10",
         "translation_revision": "sha256:24cfc6976dcfc1db69e836a38bc1949b1bf7851997d9e48330aacbc31a8baec2",
-        "fixed_path": "releases/public-0.9/works/cb/index.html#p-3"
+        "fixed_path": "releases/public-0.10/works/cb/index.html#p-3"
       }
     },
     {
@@ -1875,7 +1916,7 @@
       ],
       "work_passage_id": "cb:4",
       "html_path": "works/cb/index.html#p-4",
-      "fixed_html_path": "releases/public-0.9/works/cb/index.html#p-4",
+      "fixed_html_path": "releases/public-0.10/works/cb/index.html#p-4",
       "alignment_revision": "sha256:c4fae4e646937c3bce03de4cbe82143eb06a2c6216fbacd0fc0a8feb500cd7e8",
       "review_state": {
         "human_reviewed": false,
@@ -1885,6 +1926,16 @@
           "source_revision": "sha256:f424b2a3d4d095319a6f41da0bb9c93b04a57030ca9786209e8a4da4c60daa23",
           "translation_revision": "sha256:ac8bc21ebeb4707acb11b7937ae31acc0ecc578525a5492dc42ba3e336349812",
           "alignment_revision": "sha256:c4fae4e646937c3bce03de4cbe82143eb06a2c6216fbacd0fc0a8feb500cd7e8"
+        },
+        "scoped_ai_review": {
+          "id": "ai-meaning-review-20261203-cb",
+          "scope": "공개 원문과 한국어 번역의 의미 대응",
+          "date": "2026-12-03",
+          "targets": {
+            "source_revision": "sha256:f424b2a3d4d095319a6f41da0bb9c93b04a57030ca9786209e8a4da4c60daa23",
+            "translation_revision": "sha256:ac8bc21ebeb4707acb11b7937ae31acc0ecc578525a5492dc42ba3e336349812",
+            "alignment_revision": "sha256:c4fae4e646937c3bce03de4cbe82143eb06a2c6216fbacd0fc0a8feb500cd7e8"
+          }
         }
       },
       "rights": {
@@ -1899,9 +1950,9 @@
         "reference": "4",
         "display_reference": "CB 4",
         "edition": "1580년 공인 사본에 1619년 도르트 총회의 개정을 더한 프랑스어 본문. Philip Schaff, Bibliotheca Symbolica Ecclesiae Universalis. The Creeds of Christendom, III권(New York: Harper & Brothers, 1877; 제3판 1882), 383-436쪽. 증거 구절은 Schaff가 프랑스어 본문에 각주로 단 성경 참조이며, 증거 구절 번호는 조항마다 1부터 이어지는 번호다(Schaff의 각주 번호는 쪽마다 새로 시작한다).",
-        "release": "public-0.9",
+        "release": "public-0.10",
         "translation_revision": "sha256:ac8bc21ebeb4707acb11b7937ae31acc0ecc578525a5492dc42ba3e336349812",
-        "fixed_path": "releases/public-0.9/works/cb/index.html#p-4"
+        "fixed_path": "releases/public-0.10/works/cb/index.html#p-4"
       }
     },
     {
@@ -2139,7 +2190,7 @@
       "notes": [],
       "work_passage_id": "cb:5",
       "html_path": "works/cb/index.html#p-5",
-      "fixed_html_path": "releases/public-0.9/works/cb/index.html#p-5",
+      "fixed_html_path": "releases/public-0.10/works/cb/index.html#p-5",
       "alignment_revision": "sha256:2d18dbc134ea950fb55996352c42fc77b93c09e243f27f796851c5a9cfa08661",
       "review_state": {
         "human_reviewed": false,
@@ -2149,6 +2200,16 @@
           "source_revision": "sha256:7c199c5a4899a4f39a27363bea99d9b5a4be4fe41d098d6bd3ae9f97f0e8e7c7",
           "translation_revision": "sha256:0851ebf1b25213bd4b50e756622a3969c027c2cca029b3db9e5b2f0db01c7404",
           "alignment_revision": "sha256:2d18dbc134ea950fb55996352c42fc77b93c09e243f27f796851c5a9cfa08661"
+        },
+        "scoped_ai_review": {
+          "id": "ai-meaning-review-20261203-cb",
+          "scope": "공개 원문과 한국어 번역의 의미 대응",
+          "date": "2026-12-03",
+          "targets": {
+            "source_revision": "sha256:7c199c5a4899a4f39a27363bea99d9b5a4be4fe41d098d6bd3ae9f97f0e8e7c7",
+            "translation_revision": "sha256:0851ebf1b25213bd4b50e756622a3969c027c2cca029b3db9e5b2f0db01c7404",
+            "alignment_revision": "sha256:2d18dbc134ea950fb55996352c42fc77b93c09e243f27f796851c5a9cfa08661"
+          }
         }
       },
       "rights": {
@@ -2163,9 +2224,9 @@
         "reference": "5",
         "display_reference": "CB 5",
         "edition": "1580년 공인 사본에 1619년 도르트 총회의 개정을 더한 프랑스어 본문. Philip Schaff, Bibliotheca Symbolica Ecclesiae Universalis. The Creeds of Christendom, III권(New York: Harper & Brothers, 1877; 제3판 1882), 383-436쪽. 증거 구절은 Schaff가 프랑스어 본문에 각주로 단 성경 참조이며, 증거 구절 번호는 조항마다 1부터 이어지는 번호다(Schaff의 각주 번호는 쪽마다 새로 시작한다).",
-        "release": "public-0.9",
+        "release": "public-0.10",
         "translation_revision": "sha256:0851ebf1b25213bd4b50e756622a3969c027c2cca029b3db9e5b2f0db01c7404",
-        "fixed_path": "releases/public-0.9/works/cb/index.html#p-5"
+        "fixed_path": "releases/public-0.10/works/cb/index.html#p-5"
       }
     },
     {
@@ -2506,7 +2567,7 @@
       ],
       "work_passage_id": "cb:6",
       "html_path": "works/cb/index.html#p-6",
-      "fixed_html_path": "releases/public-0.9/works/cb/index.html#p-6",
+      "fixed_html_path": "releases/public-0.10/works/cb/index.html#p-6",
       "alignment_revision": "sha256:857e25d3bdea54e291158950cb2a037374bba554422184563a789a6975e25184",
       "review_state": {
         "human_reviewed": false,
@@ -2516,6 +2577,16 @@
           "source_revision": "sha256:620c6ec8e4641003319251ffbc8dfe11841a6b9b7f33e4d96ea65c4f054d14bc",
           "translation_revision": "sha256:6e9e260cbb49eff65a1e22351798b5c1a48b7495ff7fe5aa67e0d4813c65bd82",
           "alignment_revision": "sha256:857e25d3bdea54e291158950cb2a037374bba554422184563a789a6975e25184"
+        },
+        "scoped_ai_review": {
+          "id": "ai-meaning-review-20261203-cb",
+          "scope": "공개 원문과 한국어 번역의 의미 대응",
+          "date": "2026-12-03",
+          "targets": {
+            "source_revision": "sha256:620c6ec8e4641003319251ffbc8dfe11841a6b9b7f33e4d96ea65c4f054d14bc",
+            "translation_revision": "sha256:6e9e260cbb49eff65a1e22351798b5c1a48b7495ff7fe5aa67e0d4813c65bd82",
+            "alignment_revision": "sha256:857e25d3bdea54e291158950cb2a037374bba554422184563a789a6975e25184"
+          }
         }
       },
       "rights": {
@@ -2530,9 +2601,9 @@
         "reference": "6",
         "display_reference": "CB 6",
         "edition": "1580년 공인 사본에 1619년 도르트 총회의 개정을 더한 프랑스어 본문. Philip Schaff, Bibliotheca Symbolica Ecclesiae Universalis. The Creeds of Christendom, III권(New York: Harper & Brothers, 1877; 제3판 1882), 383-436쪽. 증거 구절은 Schaff가 프랑스어 본문에 각주로 단 성경 참조이며, 증거 구절 번호는 조항마다 1부터 이어지는 번호다(Schaff의 각주 번호는 쪽마다 새로 시작한다).",
-        "release": "public-0.9",
+        "release": "public-0.10",
         "translation_revision": "sha256:6e9e260cbb49eff65a1e22351798b5c1a48b7495ff7fe5aa67e0d4813c65bd82",
-        "fixed_path": "releases/public-0.9/works/cb/index.html#p-6"
+        "fixed_path": "releases/public-0.10/works/cb/index.html#p-6"
       }
     },
     {
@@ -3439,7 +3510,7 @@
       ],
       "work_passage_id": "cb:7",
       "html_path": "works/cb/index.html#p-7",
-      "fixed_html_path": "releases/public-0.9/works/cb/index.html#p-7",
+      "fixed_html_path": "releases/public-0.10/works/cb/index.html#p-7",
       "alignment_revision": "sha256:04a503dd357b10300520d3be0ad1f82aa80ab7e0735a4657287fb54ca6119127",
       "review_state": {
         "human_reviewed": false,
@@ -3449,6 +3520,16 @@
           "source_revision": "sha256:517b654c4580c0834107c8ed20ee8ad87009fa1afbe7a76c5ef0d76d15825f60",
           "translation_revision": "sha256:2dbb80f7e7481e123102cb13166beca59877668428f8ad20ef6cf0f16b196712",
           "alignment_revision": "sha256:04a503dd357b10300520d3be0ad1f82aa80ab7e0735a4657287fb54ca6119127"
+        },
+        "scoped_ai_review": {
+          "id": "ai-meaning-review-20261203-cb",
+          "scope": "공개 원문과 한국어 번역의 의미 대응",
+          "date": "2026-12-03",
+          "targets": {
+            "source_revision": "sha256:517b654c4580c0834107c8ed20ee8ad87009fa1afbe7a76c5ef0d76d15825f60",
+            "translation_revision": "sha256:2dbb80f7e7481e123102cb13166beca59877668428f8ad20ef6cf0f16b196712",
+            "alignment_revision": "sha256:04a503dd357b10300520d3be0ad1f82aa80ab7e0735a4657287fb54ca6119127"
+          }
         }
       },
       "rights": {
@@ -3463,9 +3544,9 @@
         "reference": "7",
         "display_reference": "CB 7",
         "edition": "1580년 공인 사본에 1619년 도르트 총회의 개정을 더한 프랑스어 본문. Philip Schaff, Bibliotheca Symbolica Ecclesiae Universalis. The Creeds of Christendom, III권(New York: Harper & Brothers, 1877; 제3판 1882), 383-436쪽. 증거 구절은 Schaff가 프랑스어 본문에 각주로 단 성경 참조이며, 증거 구절 번호는 조항마다 1부터 이어지는 번호다(Schaff의 각주 번호는 쪽마다 새로 시작한다).",
-        "release": "public-0.9",
+        "release": "public-0.10",
         "translation_revision": "sha256:2dbb80f7e7481e123102cb13166beca59877668428f8ad20ef6cf0f16b196712",
-        "fixed_path": "releases/public-0.9/works/cb/index.html#p-7"
+        "fixed_path": "releases/public-0.10/works/cb/index.html#p-7"
       }
     },
     {
@@ -4297,7 +4378,7 @@
       ],
       "work_passage_id": "cb:8",
       "html_path": "works/cb/index.html#p-8",
-      "fixed_html_path": "releases/public-0.9/works/cb/index.html#p-8",
+      "fixed_html_path": "releases/public-0.10/works/cb/index.html#p-8",
       "alignment_revision": "sha256:25579fc8e6a6e143a2fc3bb1ed83382396e59e0f9e4e49c15e1e52c99669a243",
       "review_state": {
         "human_reviewed": false,
@@ -4307,6 +4388,16 @@
           "source_revision": "sha256:2666de495ebb006098d315fbcec2c3d710f22471c6ab09e68b8ccd8c40be6ae5",
           "translation_revision": "sha256:8288dd97d743f606b16a047c266cf018f1fc73fa7a2509d81a8a506ded632a09",
           "alignment_revision": "sha256:25579fc8e6a6e143a2fc3bb1ed83382396e59e0f9e4e49c15e1e52c99669a243"
+        },
+        "scoped_ai_review": {
+          "id": "ai-meaning-review-20261203-cb",
+          "scope": "공개 원문과 한국어 번역의 의미 대응",
+          "date": "2026-12-03",
+          "targets": {
+            "source_revision": "sha256:2666de495ebb006098d315fbcec2c3d710f22471c6ab09e68b8ccd8c40be6ae5",
+            "translation_revision": "sha256:8288dd97d743f606b16a047c266cf018f1fc73fa7a2509d81a8a506ded632a09",
+            "alignment_revision": "sha256:25579fc8e6a6e143a2fc3bb1ed83382396e59e0f9e4e49c15e1e52c99669a243"
+          }
         }
       },
       "rights": {
@@ -4321,9 +4412,9 @@
         "reference": "8",
         "display_reference": "CB 8",
         "edition": "1580년 공인 사본에 1619년 도르트 총회의 개정을 더한 프랑스어 본문. Philip Schaff, Bibliotheca Symbolica Ecclesiae Universalis. The Creeds of Christendom, III권(New York: Harper & Brothers, 1877; 제3판 1882), 383-436쪽. 증거 구절은 Schaff가 프랑스어 본문에 각주로 단 성경 참조이며, 증거 구절 번호는 조항마다 1부터 이어지는 번호다(Schaff의 각주 번호는 쪽마다 새로 시작한다).",
-        "release": "public-0.9",
+        "release": "public-0.10",
         "translation_revision": "sha256:8288dd97d743f606b16a047c266cf018f1fc73fa7a2509d81a8a506ded632a09",
-        "fixed_path": "releases/public-0.9/works/cb/index.html#p-8"
+        "fixed_path": "releases/public-0.10/works/cb/index.html#p-8"
       }
     },
     {
@@ -5924,7 +6015,7 @@
       ],
       "work_passage_id": "cb:9",
       "html_path": "works/cb/index.html#p-9",
-      "fixed_html_path": "releases/public-0.9/works/cb/index.html#p-9",
+      "fixed_html_path": "releases/public-0.10/works/cb/index.html#p-9",
       "alignment_revision": "sha256:39d73d637104ff233b13a0b5f4078d3db036d4eb3dfed8b5077e6fc4570e4ee2",
       "review_state": {
         "human_reviewed": false,
@@ -5934,6 +6025,16 @@
           "source_revision": "sha256:bd53a82353776fdb18be7988a912d2a766a4a7dc6775e8782bfa7de3dcc6ef83",
           "translation_revision": "sha256:2d5ca8deb5eaacf4e98ad8f0c10516454ab59bf46e4d61f1708160e29504db03",
           "alignment_revision": "sha256:39d73d637104ff233b13a0b5f4078d3db036d4eb3dfed8b5077e6fc4570e4ee2"
+        },
+        "scoped_ai_review": {
+          "id": "ai-meaning-review-20261203-cb",
+          "scope": "공개 원문과 한국어 번역의 의미 대응",
+          "date": "2026-12-03",
+          "targets": {
+            "source_revision": "sha256:bd53a82353776fdb18be7988a912d2a766a4a7dc6775e8782bfa7de3dcc6ef83",
+            "translation_revision": "sha256:2d5ca8deb5eaacf4e98ad8f0c10516454ab59bf46e4d61f1708160e29504db03",
+            "alignment_revision": "sha256:39d73d637104ff233b13a0b5f4078d3db036d4eb3dfed8b5077e6fc4570e4ee2"
+          }
         }
       },
       "rights": {
@@ -5948,9 +6049,9 @@
         "reference": "9",
         "display_reference": "CB 9",
         "edition": "1580년 공인 사본에 1619년 도르트 총회의 개정을 더한 프랑스어 본문. Philip Schaff, Bibliotheca Symbolica Ecclesiae Universalis. The Creeds of Christendom, III권(New York: Harper & Brothers, 1877; 제3판 1882), 383-436쪽. 증거 구절은 Schaff가 프랑스어 본문에 각주로 단 성경 참조이며, 증거 구절 번호는 조항마다 1부터 이어지는 번호다(Schaff의 각주 번호는 쪽마다 새로 시작한다).",
-        "release": "public-0.9",
+        "release": "public-0.10",
         "translation_revision": "sha256:2d5ca8deb5eaacf4e98ad8f0c10516454ab59bf46e4d61f1708160e29504db03",
-        "fixed_path": "releases/public-0.9/works/cb/index.html#p-9"
+        "fixed_path": "releases/public-0.10/works/cb/index.html#p-9"
       }
     },
     {
@@ -6747,7 +6848,7 @@
       ],
       "work_passage_id": "cb:10",
       "html_path": "works/cb/index.html#p-10",
-      "fixed_html_path": "releases/public-0.9/works/cb/index.html#p-10",
+      "fixed_html_path": "releases/public-0.10/works/cb/index.html#p-10",
       "alignment_revision": "sha256:8f864927166e983a31fac944b8034d586f7577e84f4bc03efd78f294955d4ec8",
       "review_state": {
         "human_reviewed": false,
@@ -6757,6 +6858,16 @@
           "source_revision": "sha256:92c7160e479420db943ea0da8d2cdabed50c35c712fa1c27e0af996925ba3ed0",
           "translation_revision": "sha256:1c65c0a4e77edc64bb15b912ea8510314354f816ea66d828d8ee006f3e21469e",
           "alignment_revision": "sha256:8f864927166e983a31fac944b8034d586f7577e84f4bc03efd78f294955d4ec8"
+        },
+        "scoped_ai_review": {
+          "id": "ai-meaning-review-20261203-cb",
+          "scope": "공개 원문과 한국어 번역의 의미 대응",
+          "date": "2026-12-03",
+          "targets": {
+            "source_revision": "sha256:92c7160e479420db943ea0da8d2cdabed50c35c712fa1c27e0af996925ba3ed0",
+            "translation_revision": "sha256:1c65c0a4e77edc64bb15b912ea8510314354f816ea66d828d8ee006f3e21469e",
+            "alignment_revision": "sha256:8f864927166e983a31fac944b8034d586f7577e84f4bc03efd78f294955d4ec8"
+          }
         }
       },
       "rights": {
@@ -6771,9 +6882,9 @@
         "reference": "10",
         "display_reference": "CB 10",
         "edition": "1580년 공인 사본에 1619년 도르트 총회의 개정을 더한 프랑스어 본문. Philip Schaff, Bibliotheca Symbolica Ecclesiae Universalis. The Creeds of Christendom, III권(New York: Harper & Brothers, 1877; 제3판 1882), 383-436쪽. 증거 구절은 Schaff가 프랑스어 본문에 각주로 단 성경 참조이며, 증거 구절 번호는 조항마다 1부터 이어지는 번호다(Schaff의 각주 번호는 쪽마다 새로 시작한다).",
-        "release": "public-0.9",
+        "release": "public-0.10",
         "translation_revision": "sha256:1c65c0a4e77edc64bb15b912ea8510314354f816ea66d828d8ee006f3e21469e",
-        "fixed_path": "releases/public-0.9/works/cb/index.html#p-10"
+        "fixed_path": "releases/public-0.10/works/cb/index.html#p-10"
       }
     },
     {
@@ -7087,7 +7198,7 @@
       "notes": [],
       "work_passage_id": "cb:11",
       "html_path": "works/cb/index.html#p-11",
-      "fixed_html_path": "releases/public-0.9/works/cb/index.html#p-11",
+      "fixed_html_path": "releases/public-0.10/works/cb/index.html#p-11",
       "alignment_revision": "sha256:a2866fd4afc1aac1d7f4cab978fe187ef59c25c1e954cd19e66435a371a66e64",
       "review_state": {
         "human_reviewed": false,
@@ -7097,6 +7208,16 @@
           "source_revision": "sha256:93c236dfa42eaa74738a3a9c290546cef78f8ea69e3771957e038226843864d5",
           "translation_revision": "sha256:513514e5630d6aa03c935cb24a3a67f07fced10ef0b202a00eb2862f5a632997",
           "alignment_revision": "sha256:a2866fd4afc1aac1d7f4cab978fe187ef59c25c1e954cd19e66435a371a66e64"
+        },
+        "scoped_ai_review": {
+          "id": "ai-meaning-review-20261203-cb",
+          "scope": "공개 원문과 한국어 번역의 의미 대응",
+          "date": "2026-12-03",
+          "targets": {
+            "source_revision": "sha256:93c236dfa42eaa74738a3a9c290546cef78f8ea69e3771957e038226843864d5",
+            "translation_revision": "sha256:513514e5630d6aa03c935cb24a3a67f07fced10ef0b202a00eb2862f5a632997",
+            "alignment_revision": "sha256:a2866fd4afc1aac1d7f4cab978fe187ef59c25c1e954cd19e66435a371a66e64"
+          }
         }
       },
       "rights": {
@@ -7111,9 +7232,9 @@
         "reference": "11",
         "display_reference": "CB 11",
         "edition": "1580년 공인 사본에 1619년 도르트 총회의 개정을 더한 프랑스어 본문. Philip Schaff, Bibliotheca Symbolica Ecclesiae Universalis. The Creeds of Christendom, III권(New York: Harper & Brothers, 1877; 제3판 1882), 383-436쪽. 증거 구절은 Schaff가 프랑스어 본문에 각주로 단 성경 참조이며, 증거 구절 번호는 조항마다 1부터 이어지는 번호다(Schaff의 각주 번호는 쪽마다 새로 시작한다).",
-        "release": "public-0.9",
+        "release": "public-0.10",
         "translation_revision": "sha256:513514e5630d6aa03c935cb24a3a67f07fced10ef0b202a00eb2862f5a632997",
-        "fixed_path": "releases/public-0.9/works/cb/index.html#p-11"
+        "fixed_path": "releases/public-0.10/works/cb/index.html#p-11"
       }
     },
     {
@@ -8083,7 +8204,7 @@
       ],
       "work_passage_id": "cb:12",
       "html_path": "works/cb/index.html#p-12",
-      "fixed_html_path": "releases/public-0.9/works/cb/index.html#p-12",
+      "fixed_html_path": "releases/public-0.10/works/cb/index.html#p-12",
       "alignment_revision": "sha256:c3ac567d690a9ed25729d7b1a84f3559b7e9c35f287bb00ba14dbe1a4e2001a3",
       "review_state": {
         "human_reviewed": false,
@@ -8093,6 +8214,16 @@
           "source_revision": "sha256:a24a79c130bdb8466601dbd4f20367a9b32f74f08160e1d4c9ea3b93f19270d8",
           "translation_revision": "sha256:794f0c1f4333575cebe87680e07ceb030d48278eaf6f5ef7447eb5a984ac88cd",
           "alignment_revision": "sha256:c3ac567d690a9ed25729d7b1a84f3559b7e9c35f287bb00ba14dbe1a4e2001a3"
+        },
+        "scoped_ai_review": {
+          "id": "ai-meaning-review-20261203-cb",
+          "scope": "공개 원문과 한국어 번역의 의미 대응",
+          "date": "2026-12-03",
+          "targets": {
+            "source_revision": "sha256:a24a79c130bdb8466601dbd4f20367a9b32f74f08160e1d4c9ea3b93f19270d8",
+            "translation_revision": "sha256:794f0c1f4333575cebe87680e07ceb030d48278eaf6f5ef7447eb5a984ac88cd",
+            "alignment_revision": "sha256:c3ac567d690a9ed25729d7b1a84f3559b7e9c35f287bb00ba14dbe1a4e2001a3"
+          }
         }
       },
       "rights": {
@@ -8107,9 +8238,9 @@
         "reference": "12",
         "display_reference": "CB 12",
         "edition": "1580년 공인 사본에 1619년 도르트 총회의 개정을 더한 프랑스어 본문. Philip Schaff, Bibliotheca Symbolica Ecclesiae Universalis. The Creeds of Christendom, III권(New York: Harper & Brothers, 1877; 제3판 1882), 383-436쪽. 증거 구절은 Schaff가 프랑스어 본문에 각주로 단 성경 참조이며, 증거 구절 번호는 조항마다 1부터 이어지는 번호다(Schaff의 각주 번호는 쪽마다 새로 시작한다).",
-        "release": "public-0.9",
+        "release": "public-0.10",
         "translation_revision": "sha256:794f0c1f4333575cebe87680e07ceb030d48278eaf6f5ef7447eb5a984ac88cd",
-        "fixed_path": "releases/public-0.9/works/cb/index.html#p-12"
+        "fixed_path": "releases/public-0.10/works/cb/index.html#p-12"
       }
     },
     {
@@ -9186,7 +9317,7 @@
       ],
       "work_passage_id": "cb:13",
       "html_path": "works/cb/index.html#p-13",
-      "fixed_html_path": "releases/public-0.9/works/cb/index.html#p-13",
+      "fixed_html_path": "releases/public-0.10/works/cb/index.html#p-13",
       "alignment_revision": "sha256:d7d2c39cfdad7220059a38af6e852ed3baa7a1620fd07f46fbc7fa3336e30763",
       "review_state": {
         "human_reviewed": false,
@@ -9196,6 +9327,16 @@
           "source_revision": "sha256:0ff9a03737082a0d9f32adda1ec5f031ad188dff12d59c77a00a38f78777cc31",
           "translation_revision": "sha256:25c2d8a2080495cd996198e2052a53c1e6c17d1fa67fa1301d8fda082ba4f3d1",
           "alignment_revision": "sha256:d7d2c39cfdad7220059a38af6e852ed3baa7a1620fd07f46fbc7fa3336e30763"
+        },
+        "scoped_ai_review": {
+          "id": "ai-meaning-review-20261203-cb",
+          "scope": "공개 원문과 한국어 번역의 의미 대응",
+          "date": "2026-12-03",
+          "targets": {
+            "source_revision": "sha256:0ff9a03737082a0d9f32adda1ec5f031ad188dff12d59c77a00a38f78777cc31",
+            "translation_revision": "sha256:25c2d8a2080495cd996198e2052a53c1e6c17d1fa67fa1301d8fda082ba4f3d1",
+            "alignment_revision": "sha256:d7d2c39cfdad7220059a38af6e852ed3baa7a1620fd07f46fbc7fa3336e30763"
+          }
         }
       },
       "rights": {
@@ -9210,9 +9351,9 @@
         "reference": "13",
         "display_reference": "CB 13",
         "edition": "1580년 공인 사본에 1619년 도르트 총회의 개정을 더한 프랑스어 본문. Philip Schaff, Bibliotheca Symbolica Ecclesiae Universalis. The Creeds of Christendom, III권(New York: Harper & Brothers, 1877; 제3판 1882), 383-436쪽. 증거 구절은 Schaff가 프랑스어 본문에 각주로 단 성경 참조이며, 증거 구절 번호는 조항마다 1부터 이어지는 번호다(Schaff의 각주 번호는 쪽마다 새로 시작한다).",
-        "release": "public-0.9",
+        "release": "public-0.10",
         "translation_revision": "sha256:25c2d8a2080495cd996198e2052a53c1e6c17d1fa67fa1301d8fda082ba4f3d1",
-        "fixed_path": "releases/public-0.9/works/cb/index.html#p-13"
+        "fixed_path": "releases/public-0.10/works/cb/index.html#p-13"
       }
     },
     {
@@ -10670,7 +10811,7 @@
       ],
       "work_passage_id": "cb:14",
       "html_path": "works/cb/index.html#p-14",
-      "fixed_html_path": "releases/public-0.9/works/cb/index.html#p-14",
+      "fixed_html_path": "releases/public-0.10/works/cb/index.html#p-14",
       "alignment_revision": "sha256:fdacbc580389cae6a11a202d4bacbec6dba6d5804bbb8484939cf76133098a51",
       "review_state": {
         "human_reviewed": false,
@@ -10680,6 +10821,16 @@
           "source_revision": "sha256:7cddd1760942cd5500cbc017c1ff7d03a6d5bd2e838af932d08e7bd19521f248",
           "translation_revision": "sha256:75124cb5860da266cdee3d652edbe9eea4a3ec3a65eb03698200aaadf6fb721f",
           "alignment_revision": "sha256:fdacbc580389cae6a11a202d4bacbec6dba6d5804bbb8484939cf76133098a51"
+        },
+        "scoped_ai_review": {
+          "id": "ai-meaning-review-20261203-cb",
+          "scope": "공개 원문과 한국어 번역의 의미 대응",
+          "date": "2026-12-03",
+          "targets": {
+            "source_revision": "sha256:7cddd1760942cd5500cbc017c1ff7d03a6d5bd2e838af932d08e7bd19521f248",
+            "translation_revision": "sha256:75124cb5860da266cdee3d652edbe9eea4a3ec3a65eb03698200aaadf6fb721f",
+            "alignment_revision": "sha256:fdacbc580389cae6a11a202d4bacbec6dba6d5804bbb8484939cf76133098a51"
+          }
         }
       },
       "rights": {
@@ -10694,9 +10845,9 @@
         "reference": "14",
         "display_reference": "CB 14",
         "edition": "1580년 공인 사본에 1619년 도르트 총회의 개정을 더한 프랑스어 본문. Philip Schaff, Bibliotheca Symbolica Ecclesiae Universalis. The Creeds of Christendom, III권(New York: Harper & Brothers, 1877; 제3판 1882), 383-436쪽. 증거 구절은 Schaff가 프랑스어 본문에 각주로 단 성경 참조이며, 증거 구절 번호는 조항마다 1부터 이어지는 번호다(Schaff의 각주 번호는 쪽마다 새로 시작한다).",
-        "release": "public-0.9",
+        "release": "public-0.10",
         "translation_revision": "sha256:75124cb5860da266cdee3d652edbe9eea4a3ec3a65eb03698200aaadf6fb721f",
-        "fixed_path": "releases/public-0.9/works/cb/index.html#p-14"
+        "fixed_path": "releases/public-0.10/works/cb/index.html#p-14"
       }
     },
     {
@@ -11328,7 +11479,7 @@
       ],
       "work_passage_id": "cb:15",
       "html_path": "works/cb/index.html#p-15",
-      "fixed_html_path": "releases/public-0.9/works/cb/index.html#p-15",
+      "fixed_html_path": "releases/public-0.10/works/cb/index.html#p-15",
       "alignment_revision": "sha256:930d195b3729520aa15e65b15c0d5990a49f2def2e4d29826b42d6211b998513",
       "review_state": {
         "human_reviewed": false,
@@ -11338,6 +11489,16 @@
           "source_revision": "sha256:75fb15fe417dc7a550b51231e90cff5493a68593fdceafa0041cb5a7af402b2f",
           "translation_revision": "sha256:896f41fc78bd3319a80169ec75f7e6347fc2446bc1edd05d38b5800014340f38",
           "alignment_revision": "sha256:930d195b3729520aa15e65b15c0d5990a49f2def2e4d29826b42d6211b998513"
+        },
+        "scoped_ai_review": {
+          "id": "ai-meaning-review-20261203-cb",
+          "scope": "공개 원문과 한국어 번역의 의미 대응",
+          "date": "2026-12-03",
+          "targets": {
+            "source_revision": "sha256:75fb15fe417dc7a550b51231e90cff5493a68593fdceafa0041cb5a7af402b2f",
+            "translation_revision": "sha256:896f41fc78bd3319a80169ec75f7e6347fc2446bc1edd05d38b5800014340f38",
+            "alignment_revision": "sha256:930d195b3729520aa15e65b15c0d5990a49f2def2e4d29826b42d6211b998513"
+          }
         }
       },
       "rights": {
@@ -11352,9 +11513,9 @@
         "reference": "15",
         "display_reference": "CB 15",
         "edition": "1580년 공인 사본에 1619년 도르트 총회의 개정을 더한 프랑스어 본문. Philip Schaff, Bibliotheca Symbolica Ecclesiae Universalis. The Creeds of Christendom, III권(New York: Harper & Brothers, 1877; 제3판 1882), 383-436쪽. 증거 구절은 Schaff가 프랑스어 본문에 각주로 단 성경 참조이며, 증거 구절 번호는 조항마다 1부터 이어지는 번호다(Schaff의 각주 번호는 쪽마다 새로 시작한다).",
-        "release": "public-0.9",
+        "release": "public-0.10",
         "translation_revision": "sha256:896f41fc78bd3319a80169ec75f7e6347fc2446bc1edd05d38b5800014340f38",
-        "fixed_path": "releases/public-0.9/works/cb/index.html#p-15"
+        "fixed_path": "releases/public-0.10/works/cb/index.html#p-15"
       }
     },
     {
@@ -11830,7 +11991,7 @@
       ],
       "work_passage_id": "cb:16",
       "html_path": "works/cb/index.html#p-16",
-      "fixed_html_path": "releases/public-0.9/works/cb/index.html#p-16",
+      "fixed_html_path": "releases/public-0.10/works/cb/index.html#p-16",
       "alignment_revision": "sha256:ed8b9884a91dc9626c7643bfb90c03958cc20238e86ebda706525479dba53004",
       "review_state": {
         "human_reviewed": false,
@@ -11840,6 +12001,16 @@
           "source_revision": "sha256:07cf2db6f22d7b4b0f7c6f7cf019331cea92e8cfe0b9957cce29e581cdbcba6a",
           "translation_revision": "sha256:5b9a005fef71c3254b261dbde322a3add0870cacecfd3154e5bb6f4b2484d253",
           "alignment_revision": "sha256:ed8b9884a91dc9626c7643bfb90c03958cc20238e86ebda706525479dba53004"
+        },
+        "scoped_ai_review": {
+          "id": "ai-meaning-review-20261203-cb",
+          "scope": "공개 원문과 한국어 번역의 의미 대응",
+          "date": "2026-12-03",
+          "targets": {
+            "source_revision": "sha256:07cf2db6f22d7b4b0f7c6f7cf019331cea92e8cfe0b9957cce29e581cdbcba6a",
+            "translation_revision": "sha256:5b9a005fef71c3254b261dbde322a3add0870cacecfd3154e5bb6f4b2484d253",
+            "alignment_revision": "sha256:ed8b9884a91dc9626c7643bfb90c03958cc20238e86ebda706525479dba53004"
+          }
         }
       },
       "rights": {
@@ -11854,9 +12025,9 @@
         "reference": "16",
         "display_reference": "CB 16",
         "edition": "1580년 공인 사본에 1619년 도르트 총회의 개정을 더한 프랑스어 본문. Philip Schaff, Bibliotheca Symbolica Ecclesiae Universalis. The Creeds of Christendom, III권(New York: Harper & Brothers, 1877; 제3판 1882), 383-436쪽. 증거 구절은 Schaff가 프랑스어 본문에 각주로 단 성경 참조이며, 증거 구절 번호는 조항마다 1부터 이어지는 번호다(Schaff의 각주 번호는 쪽마다 새로 시작한다).",
-        "release": "public-0.9",
+        "release": "public-0.10",
         "translation_revision": "sha256:5b9a005fef71c3254b261dbde322a3add0870cacecfd3154e5bb6f4b2484d253",
-        "fixed_path": "releases/public-0.9/works/cb/index.html#p-16"
+        "fixed_path": "releases/public-0.10/works/cb/index.html#p-16"
       }
     },
     {
@@ -12159,7 +12330,7 @@
       "notes": [],
       "work_passage_id": "cb:17",
       "html_path": "works/cb/index.html#p-17",
-      "fixed_html_path": "releases/public-0.9/works/cb/index.html#p-17",
+      "fixed_html_path": "releases/public-0.10/works/cb/index.html#p-17",
       "alignment_revision": "sha256:f4d782c879ee6243f062af89870aef3c9c5af1a5851997c80082af4a33fa8afc",
       "review_state": {
         "human_reviewed": false,
@@ -12169,6 +12340,16 @@
           "source_revision": "sha256:0eddbcde96b7400a3939f1f0efbbbf05f40f3a02fd91313ac5b84d6a414e4943",
           "translation_revision": "sha256:d40677453e817c313540297df6e33cf1544bcfaa52ae86eb6fafbb7cb1a864d6",
           "alignment_revision": "sha256:f4d782c879ee6243f062af89870aef3c9c5af1a5851997c80082af4a33fa8afc"
+        },
+        "scoped_ai_review": {
+          "id": "ai-meaning-review-20261203-cb",
+          "scope": "공개 원문과 한국어 번역의 의미 대응",
+          "date": "2026-12-03",
+          "targets": {
+            "source_revision": "sha256:0eddbcde96b7400a3939f1f0efbbbf05f40f3a02fd91313ac5b84d6a414e4943",
+            "translation_revision": "sha256:d40677453e817c313540297df6e33cf1544bcfaa52ae86eb6fafbb7cb1a864d6",
+            "alignment_revision": "sha256:f4d782c879ee6243f062af89870aef3c9c5af1a5851997c80082af4a33fa8afc"
+          }
         }
       },
       "rights": {
@@ -12183,9 +12364,9 @@
         "reference": "17",
         "display_reference": "CB 17",
         "edition": "1580년 공인 사본에 1619년 도르트 총회의 개정을 더한 프랑스어 본문. Philip Schaff, Bibliotheca Symbolica Ecclesiae Universalis. The Creeds of Christendom, III권(New York: Harper & Brothers, 1877; 제3판 1882), 383-436쪽. 증거 구절은 Schaff가 프랑스어 본문에 각주로 단 성경 참조이며, 증거 구절 번호는 조항마다 1부터 이어지는 번호다(Schaff의 각주 번호는 쪽마다 새로 시작한다).",
-        "release": "public-0.9",
+        "release": "public-0.10",
         "translation_revision": "sha256:d40677453e817c313540297df6e33cf1544bcfaa52ae86eb6fafbb7cb1a864d6",
-        "fixed_path": "releases/public-0.9/works/cb/index.html#p-17"
+        "fixed_path": "releases/public-0.10/works/cb/index.html#p-17"
       }
     },
     {
@@ -13174,7 +13355,7 @@
       ],
       "work_passage_id": "cb:18",
       "html_path": "works/cb/index.html#p-18",
-      "fixed_html_path": "releases/public-0.9/works/cb/index.html#p-18",
+      "fixed_html_path": "releases/public-0.10/works/cb/index.html#p-18",
       "alignment_revision": "sha256:dd14dc67228b190409249653cc648e2c02ea9f4f0cb2ec33d6655dfa5f9e8c33",
       "review_state": {
         "human_reviewed": false,
@@ -13184,6 +13365,16 @@
           "source_revision": "sha256:0b5dece2e06bd15fc506980710966cc90758f0958bd50200fbb97a69b442746d",
           "translation_revision": "sha256:42c6e04249d87af62dfbd57e46ada410b00bb0dea4bcdff5f4dc2709fc23e10d",
           "alignment_revision": "sha256:dd14dc67228b190409249653cc648e2c02ea9f4f0cb2ec33d6655dfa5f9e8c33"
+        },
+        "scoped_ai_review": {
+          "id": "ai-meaning-review-20261203-cb",
+          "scope": "공개 원문과 한국어 번역의 의미 대응",
+          "date": "2026-12-03",
+          "targets": {
+            "source_revision": "sha256:0b5dece2e06bd15fc506980710966cc90758f0958bd50200fbb97a69b442746d",
+            "translation_revision": "sha256:42c6e04249d87af62dfbd57e46ada410b00bb0dea4bcdff5f4dc2709fc23e10d",
+            "alignment_revision": "sha256:dd14dc67228b190409249653cc648e2c02ea9f4f0cb2ec33d6655dfa5f9e8c33"
+          }
         }
       },
       "rights": {
@@ -13198,9 +13389,9 @@
         "reference": "18",
         "display_reference": "CB 18",
         "edition": "1580년 공인 사본에 1619년 도르트 총회의 개정을 더한 프랑스어 본문. Philip Schaff, Bibliotheca Symbolica Ecclesiae Universalis. The Creeds of Christendom, III권(New York: Harper & Brothers, 1877; 제3판 1882), 383-436쪽. 증거 구절은 Schaff가 프랑스어 본문에 각주로 단 성경 참조이며, 증거 구절 번호는 조항마다 1부터 이어지는 번호다(Schaff의 각주 번호는 쪽마다 새로 시작한다).",
-        "release": "public-0.9",
+        "release": "public-0.10",
         "translation_revision": "sha256:42c6e04249d87af62dfbd57e46ada410b00bb0dea4bcdff5f4dc2709fc23e10d",
-        "fixed_path": "releases/public-0.9/works/cb/index.html#p-18"
+        "fixed_path": "releases/public-0.10/works/cb/index.html#p-18"
       }
     },
     {
@@ -14007,7 +14198,7 @@
       ],
       "work_passage_id": "cb:19",
       "html_path": "works/cb/index.html#p-19",
-      "fixed_html_path": "releases/public-0.9/works/cb/index.html#p-19",
+      "fixed_html_path": "releases/public-0.10/works/cb/index.html#p-19",
       "alignment_revision": "sha256:99ee8bdb33770a1fa0eb215400bce5346dcca50edffa201d3e3d42bb0275235e",
       "review_state": {
         "human_reviewed": false,
@@ -14017,6 +14208,16 @@
           "source_revision": "sha256:05f8815de511483ab500770883aac800c9c47ea3c7e84abf749b89dffab186e7",
           "translation_revision": "sha256:59007aecbd41994044700fb9cc0defb039a9c2dbaef8869ef197c37e63003d0d",
           "alignment_revision": "sha256:99ee8bdb33770a1fa0eb215400bce5346dcca50edffa201d3e3d42bb0275235e"
+        },
+        "scoped_ai_review": {
+          "id": "ai-meaning-review-20261203-cb",
+          "scope": "공개 원문과 한국어 번역의 의미 대응",
+          "date": "2026-12-03",
+          "targets": {
+            "source_revision": "sha256:05f8815de511483ab500770883aac800c9c47ea3c7e84abf749b89dffab186e7",
+            "translation_revision": "sha256:59007aecbd41994044700fb9cc0defb039a9c2dbaef8869ef197c37e63003d0d",
+            "alignment_revision": "sha256:99ee8bdb33770a1fa0eb215400bce5346dcca50edffa201d3e3d42bb0275235e"
+          }
         }
       },
       "rights": {
@@ -14031,9 +14232,9 @@
         "reference": "19",
         "display_reference": "CB 19",
         "edition": "1580년 공인 사본에 1619년 도르트 총회의 개정을 더한 프랑스어 본문. Philip Schaff, Bibliotheca Symbolica Ecclesiae Universalis. The Creeds of Christendom, III권(New York: Harper & Brothers, 1877; 제3판 1882), 383-436쪽. 증거 구절은 Schaff가 프랑스어 본문에 각주로 단 성경 참조이며, 증거 구절 번호는 조항마다 1부터 이어지는 번호다(Schaff의 각주 번호는 쪽마다 새로 시작한다).",
-        "release": "public-0.9",
+        "release": "public-0.10",
         "translation_revision": "sha256:59007aecbd41994044700fb9cc0defb039a9c2dbaef8869ef197c37e63003d0d",
-        "fixed_path": "releases/public-0.9/works/cb/index.html#p-19"
+        "fixed_path": "releases/public-0.10/works/cb/index.html#p-19"
       }
     },
     {
@@ -14398,7 +14599,7 @@
       "notes": [],
       "work_passage_id": "cb:20",
       "html_path": "works/cb/index.html#p-20",
-      "fixed_html_path": "releases/public-0.9/works/cb/index.html#p-20",
+      "fixed_html_path": "releases/public-0.10/works/cb/index.html#p-20",
       "alignment_revision": "sha256:4a49072b3e1f2fa0b78b2a544d01f8a91a608a111fa406e90df5706db8ababd0",
       "review_state": {
         "human_reviewed": false,
@@ -14408,6 +14609,16 @@
           "source_revision": "sha256:878dbbb6b10157346316f2fa04ec25b7787bdf9e65fd57016eeb7979aa164efd",
           "translation_revision": "sha256:88dab063d02486052f5f94cf5860a7c181395aa127cb6cf9fdc26183e6a1e991",
           "alignment_revision": "sha256:4a49072b3e1f2fa0b78b2a544d01f8a91a608a111fa406e90df5706db8ababd0"
+        },
+        "scoped_ai_review": {
+          "id": "ai-meaning-review-20261203-cb",
+          "scope": "공개 원문과 한국어 번역의 의미 대응",
+          "date": "2026-12-03",
+          "targets": {
+            "source_revision": "sha256:878dbbb6b10157346316f2fa04ec25b7787bdf9e65fd57016eeb7979aa164efd",
+            "translation_revision": "sha256:88dab063d02486052f5f94cf5860a7c181395aa127cb6cf9fdc26183e6a1e991",
+            "alignment_revision": "sha256:4a49072b3e1f2fa0b78b2a544d01f8a91a608a111fa406e90df5706db8ababd0"
+          }
         }
       },
       "rights": {
@@ -14422,9 +14633,9 @@
         "reference": "20",
         "display_reference": "CB 20",
         "edition": "1580년 공인 사본에 1619년 도르트 총회의 개정을 더한 프랑스어 본문. Philip Schaff, Bibliotheca Symbolica Ecclesiae Universalis. The Creeds of Christendom, III권(New York: Harper & Brothers, 1877; 제3판 1882), 383-436쪽. 증거 구절은 Schaff가 프랑스어 본문에 각주로 단 성경 참조이며, 증거 구절 번호는 조항마다 1부터 이어지는 번호다(Schaff의 각주 번호는 쪽마다 새로 시작한다).",
-        "release": "public-0.9",
+        "release": "public-0.10",
         "translation_revision": "sha256:88dab063d02486052f5f94cf5860a7c181395aa127cb6cf9fdc26183e6a1e991",
-        "fixed_path": "releases/public-0.9/works/cb/index.html#p-20"
+        "fixed_path": "releases/public-0.10/works/cb/index.html#p-20"
       }
     },
     {
@@ -15531,7 +15742,7 @@
       "notes": [],
       "work_passage_id": "cb:21",
       "html_path": "works/cb/index.html#p-21",
-      "fixed_html_path": "releases/public-0.9/works/cb/index.html#p-21",
+      "fixed_html_path": "releases/public-0.10/works/cb/index.html#p-21",
       "alignment_revision": "sha256:224a5c3576a49bb148e39ed7816a277df9337d094750774c828ecd25804c5b03",
       "review_state": {
         "human_reviewed": false,
@@ -15541,6 +15752,16 @@
           "source_revision": "sha256:7cea607ff04368a0d807c00331ef4ec2cf5b736a0cd4a658f15df81da93f53fe",
           "translation_revision": "sha256:98ea01425898c416e8fbe12a93bb305a2c08b72c49f8183595d3e72164c2523a",
           "alignment_revision": "sha256:224a5c3576a49bb148e39ed7816a277df9337d094750774c828ecd25804c5b03"
+        },
+        "scoped_ai_review": {
+          "id": "ai-meaning-review-20261203-cb",
+          "scope": "공개 원문과 한국어 번역의 의미 대응",
+          "date": "2026-12-03",
+          "targets": {
+            "source_revision": "sha256:7cea607ff04368a0d807c00331ef4ec2cf5b736a0cd4a658f15df81da93f53fe",
+            "translation_revision": "sha256:98ea01425898c416e8fbe12a93bb305a2c08b72c49f8183595d3e72164c2523a",
+            "alignment_revision": "sha256:224a5c3576a49bb148e39ed7816a277df9337d094750774c828ecd25804c5b03"
+          }
         }
       },
       "rights": {
@@ -15555,9 +15776,9 @@
         "reference": "21",
         "display_reference": "CB 21",
         "edition": "1580년 공인 사본에 1619년 도르트 총회의 개정을 더한 프랑스어 본문. Philip Schaff, Bibliotheca Symbolica Ecclesiae Universalis. The Creeds of Christendom, III권(New York: Harper & Brothers, 1877; 제3판 1882), 383-436쪽. 증거 구절은 Schaff가 프랑스어 본문에 각주로 단 성경 참조이며, 증거 구절 번호는 조항마다 1부터 이어지는 번호다(Schaff의 각주 번호는 쪽마다 새로 시작한다).",
-        "release": "public-0.9",
+        "release": "public-0.10",
         "translation_revision": "sha256:98ea01425898c416e8fbe12a93bb305a2c08b72c49f8183595d3e72164c2523a",
-        "fixed_path": "releases/public-0.9/works/cb/index.html#p-21"
+        "fixed_path": "releases/public-0.10/works/cb/index.html#p-21"
       }
     },
     {
@@ -16389,7 +16610,7 @@
       ],
       "work_passage_id": "cb:22",
       "html_path": "works/cb/index.html#p-22",
-      "fixed_html_path": "releases/public-0.9/works/cb/index.html#p-22",
+      "fixed_html_path": "releases/public-0.10/works/cb/index.html#p-22",
       "alignment_revision": "sha256:e954b5f5ff370c771976b17ba47d88fad9e0959098f255607a0fec065a079a9c",
       "review_state": {
         "human_reviewed": false,
@@ -16399,6 +16620,16 @@
           "source_revision": "sha256:a4478f93eda9a65bb73224fe3d92814bf83adec73a5c6f3c2924378bf24dcf46",
           "translation_revision": "sha256:83fe0b812001ef923a785fa684acf355c6e621a00d6d34c0970f6aa912255785",
           "alignment_revision": "sha256:e954b5f5ff370c771976b17ba47d88fad9e0959098f255607a0fec065a079a9c"
+        },
+        "scoped_ai_review": {
+          "id": "ai-meaning-review-20261203-cb",
+          "scope": "공개 원문과 한국어 번역의 의미 대응",
+          "date": "2026-12-03",
+          "targets": {
+            "source_revision": "sha256:a4478f93eda9a65bb73224fe3d92814bf83adec73a5c6f3c2924378bf24dcf46",
+            "translation_revision": "sha256:83fe0b812001ef923a785fa684acf355c6e621a00d6d34c0970f6aa912255785",
+            "alignment_revision": "sha256:e954b5f5ff370c771976b17ba47d88fad9e0959098f255607a0fec065a079a9c"
+          }
         }
       },
       "rights": {
@@ -16413,9 +16644,9 @@
         "reference": "22",
         "display_reference": "CB 22",
         "edition": "1580년 공인 사본에 1619년 도르트 총회의 개정을 더한 프랑스어 본문. Philip Schaff, Bibliotheca Symbolica Ecclesiae Universalis. The Creeds of Christendom, III권(New York: Harper & Brothers, 1877; 제3판 1882), 383-436쪽. 증거 구절은 Schaff가 프랑스어 본문에 각주로 단 성경 참조이며, 증거 구절 번호는 조항마다 1부터 이어지는 번호다(Schaff의 각주 번호는 쪽마다 새로 시작한다).",
-        "release": "public-0.9",
+        "release": "public-0.10",
         "translation_revision": "sha256:83fe0b812001ef923a785fa684acf355c6e621a00d6d34c0970f6aa912255785",
-        "fixed_path": "releases/public-0.9/works/cb/index.html#p-22"
+        "fixed_path": "releases/public-0.10/works/cb/index.html#p-22"
       }
     },
     {
@@ -17310,7 +17541,7 @@
       "notes": [],
       "work_passage_id": "cb:23",
       "html_path": "works/cb/index.html#p-23",
-      "fixed_html_path": "releases/public-0.9/works/cb/index.html#p-23",
+      "fixed_html_path": "releases/public-0.10/works/cb/index.html#p-23",
       "alignment_revision": "sha256:a8c72cd545e8eb3f533524c189234b6126d0c88d9ef401b93958e4c995bb36f9",
       "review_state": {
         "human_reviewed": false,
@@ -17320,6 +17551,16 @@
           "source_revision": "sha256:0ce44362ee29d544dfa4d77a83b9aa043cd43b8f7cc86b3a8deea11b187871a1",
           "translation_revision": "sha256:085343abedc411d4da55db9ba8ec106bd52e80fbce47af8826cad4d5b3e0e59e",
           "alignment_revision": "sha256:a8c72cd545e8eb3f533524c189234b6126d0c88d9ef401b93958e4c995bb36f9"
+        },
+        "scoped_ai_review": {
+          "id": "ai-meaning-review-20261203-cb",
+          "scope": "공개 원문과 한국어 번역의 의미 대응",
+          "date": "2026-12-03",
+          "targets": {
+            "source_revision": "sha256:0ce44362ee29d544dfa4d77a83b9aa043cd43b8f7cc86b3a8deea11b187871a1",
+            "translation_revision": "sha256:085343abedc411d4da55db9ba8ec106bd52e80fbce47af8826cad4d5b3e0e59e",
+            "alignment_revision": "sha256:a8c72cd545e8eb3f533524c189234b6126d0c88d9ef401b93958e4c995bb36f9"
+          }
         }
       },
       "rights": {
@@ -17334,9 +17575,9 @@
         "reference": "23",
         "display_reference": "CB 23",
         "edition": "1580년 공인 사본에 1619년 도르트 총회의 개정을 더한 프랑스어 본문. Philip Schaff, Bibliotheca Symbolica Ecclesiae Universalis. The Creeds of Christendom, III권(New York: Harper & Brothers, 1877; 제3판 1882), 383-436쪽. 증거 구절은 Schaff가 프랑스어 본문에 각주로 단 성경 참조이며, 증거 구절 번호는 조항마다 1부터 이어지는 번호다(Schaff의 각주 번호는 쪽마다 새로 시작한다).",
-        "release": "public-0.9",
+        "release": "public-0.10",
         "translation_revision": "sha256:085343abedc411d4da55db9ba8ec106bd52e80fbce47af8826cad4d5b3e0e59e",
-        "fixed_path": "releases/public-0.9/works/cb/index.html#p-23"
+        "fixed_path": "releases/public-0.10/works/cb/index.html#p-23"
       }
     },
     {
@@ -18839,7 +19080,7 @@
       ],
       "work_passage_id": "cb:24",
       "html_path": "works/cb/index.html#p-24",
-      "fixed_html_path": "releases/public-0.9/works/cb/index.html#p-24",
+      "fixed_html_path": "releases/public-0.10/works/cb/index.html#p-24",
       "alignment_revision": "sha256:63079207a9af19a35cf6ad4333e62d69659193829e60b357c96398a6f7d20f75",
       "review_state": {
         "human_reviewed": false,
@@ -18849,6 +19090,16 @@
           "source_revision": "sha256:5dbf4288ba2304a0ba6b982648e91f6b112db36570c9cd426ed7f24be71075de",
           "translation_revision": "sha256:87589527adb5b916236b66cbcd5a4baa70c3f42463fe72333523371afe811bcf",
           "alignment_revision": "sha256:63079207a9af19a35cf6ad4333e62d69659193829e60b357c96398a6f7d20f75"
+        },
+        "scoped_ai_review": {
+          "id": "ai-meaning-review-20261203-cb",
+          "scope": "공개 원문과 한국어 번역의 의미 대응",
+          "date": "2026-12-03",
+          "targets": {
+            "source_revision": "sha256:5dbf4288ba2304a0ba6b982648e91f6b112db36570c9cd426ed7f24be71075de",
+            "translation_revision": "sha256:87589527adb5b916236b66cbcd5a4baa70c3f42463fe72333523371afe811bcf",
+            "alignment_revision": "sha256:63079207a9af19a35cf6ad4333e62d69659193829e60b357c96398a6f7d20f75"
+          }
         }
       },
       "rights": {
@@ -18863,9 +19114,9 @@
         "reference": "24",
         "display_reference": "CB 24",
         "edition": "1580년 공인 사본에 1619년 도르트 총회의 개정을 더한 프랑스어 본문. Philip Schaff, Bibliotheca Symbolica Ecclesiae Universalis. The Creeds of Christendom, III권(New York: Harper & Brothers, 1877; 제3판 1882), 383-436쪽. 증거 구절은 Schaff가 프랑스어 본문에 각주로 단 성경 참조이며, 증거 구절 번호는 조항마다 1부터 이어지는 번호다(Schaff의 각주 번호는 쪽마다 새로 시작한다).",
-        "release": "public-0.9",
+        "release": "public-0.10",
         "translation_revision": "sha256:87589527adb5b916236b66cbcd5a4baa70c3f42463fe72333523371afe811bcf",
-        "fixed_path": "releases/public-0.9/works/cb/index.html#p-24"
+        "fixed_path": "releases/public-0.10/works/cb/index.html#p-24"
       }
     },
     {
@@ -19164,7 +19415,7 @@
       "notes": [],
       "work_passage_id": "cb:25",
       "html_path": "works/cb/index.html#p-25",
-      "fixed_html_path": "releases/public-0.9/works/cb/index.html#p-25",
+      "fixed_html_path": "releases/public-0.10/works/cb/index.html#p-25",
       "alignment_revision": "sha256:5ec27f84627b42ce15e534b5d7093c6a317126716dbcb6afa3e386dfeb76f2c3",
       "review_state": {
         "human_reviewed": false,
@@ -19174,6 +19425,16 @@
           "source_revision": "sha256:71130fa4a7ef021a2a7b9d084be3ccbe5a211c8ac7b16db8e0d7f1d7f6ef1ccc",
           "translation_revision": "sha256:800f2cc3bb22303ed593c424dc3c81025ff13904ad48e2f8976c8326a6241fe0",
           "alignment_revision": "sha256:5ec27f84627b42ce15e534b5d7093c6a317126716dbcb6afa3e386dfeb76f2c3"
+        },
+        "scoped_ai_review": {
+          "id": "ai-meaning-review-20261203-cb",
+          "scope": "공개 원문과 한국어 번역의 의미 대응",
+          "date": "2026-12-03",
+          "targets": {
+            "source_revision": "sha256:71130fa4a7ef021a2a7b9d084be3ccbe5a211c8ac7b16db8e0d7f1d7f6ef1ccc",
+            "translation_revision": "sha256:800f2cc3bb22303ed593c424dc3c81025ff13904ad48e2f8976c8326a6241fe0",
+            "alignment_revision": "sha256:5ec27f84627b42ce15e534b5d7093c6a317126716dbcb6afa3e386dfeb76f2c3"
+          }
         }
       },
       "rights": {
@@ -19188,9 +19449,9 @@
         "reference": "25",
         "display_reference": "CB 25",
         "edition": "1580년 공인 사본에 1619년 도르트 총회의 개정을 더한 프랑스어 본문. Philip Schaff, Bibliotheca Symbolica Ecclesiae Universalis. The Creeds of Christendom, III권(New York: Harper & Brothers, 1877; 제3판 1882), 383-436쪽. 증거 구절은 Schaff가 프랑스어 본문에 각주로 단 성경 참조이며, 증거 구절 번호는 조항마다 1부터 이어지는 번호다(Schaff의 각주 번호는 쪽마다 새로 시작한다).",
-        "release": "public-0.9",
+        "release": "public-0.10",
         "translation_revision": "sha256:800f2cc3bb22303ed593c424dc3c81025ff13904ad48e2f8976c8326a6241fe0",
-        "fixed_path": "releases/public-0.9/works/cb/index.html#p-25"
+        "fixed_path": "releases/public-0.10/works/cb/index.html#p-25"
       }
     },
     {
@@ -21218,7 +21479,7 @@
       ],
       "work_passage_id": "cb:26",
       "html_path": "works/cb/index.html#p-26",
-      "fixed_html_path": "releases/public-0.9/works/cb/index.html#p-26",
+      "fixed_html_path": "releases/public-0.10/works/cb/index.html#p-26",
       "alignment_revision": "sha256:25dc4e62a2d59ac118b7720abfb6beb8c62c7298b11b0ece61afcd9acee6bfcd",
       "review_state": {
         "human_reviewed": false,
@@ -21228,6 +21489,16 @@
           "source_revision": "sha256:b388dc8809a5e6cbc4a5ecf2aa542c21c9b473b12b73fb7822b7074d415226fe",
           "translation_revision": "sha256:d23f13bb170b69d4b40ad9c540531012f00ca639fd9017dbb09a16540215bbdd",
           "alignment_revision": "sha256:25dc4e62a2d59ac118b7720abfb6beb8c62c7298b11b0ece61afcd9acee6bfcd"
+        },
+        "scoped_ai_review": {
+          "id": "ai-meaning-review-20261203-cb",
+          "scope": "공개 원문과 한국어 번역의 의미 대응",
+          "date": "2026-12-03",
+          "targets": {
+            "source_revision": "sha256:b388dc8809a5e6cbc4a5ecf2aa542c21c9b473b12b73fb7822b7074d415226fe",
+            "translation_revision": "sha256:d23f13bb170b69d4b40ad9c540531012f00ca639fd9017dbb09a16540215bbdd",
+            "alignment_revision": "sha256:25dc4e62a2d59ac118b7720abfb6beb8c62c7298b11b0ece61afcd9acee6bfcd"
+          }
         }
       },
       "rights": {
@@ -21242,9 +21513,9 @@
         "reference": "26",
         "display_reference": "CB 26",
         "edition": "1580년 공인 사본에 1619년 도르트 총회의 개정을 더한 프랑스어 본문. Philip Schaff, Bibliotheca Symbolica Ecclesiae Universalis. The Creeds of Christendom, III권(New York: Harper & Brothers, 1877; 제3판 1882), 383-436쪽. 증거 구절은 Schaff가 프랑스어 본문에 각주로 단 성경 참조이며, 증거 구절 번호는 조항마다 1부터 이어지는 번호다(Schaff의 각주 번호는 쪽마다 새로 시작한다).",
-        "release": "public-0.9",
+        "release": "public-0.10",
         "translation_revision": "sha256:d23f13bb170b69d4b40ad9c540531012f00ca639fd9017dbb09a16540215bbdd",
-        "fixed_path": "releases/public-0.9/works/cb/index.html#p-26"
+        "fixed_path": "releases/public-0.10/works/cb/index.html#p-26"
       }
     },
     {
@@ -21974,7 +22245,7 @@
       ],
       "work_passage_id": "cb:27",
       "html_path": "works/cb/index.html#p-27",
-      "fixed_html_path": "releases/public-0.9/works/cb/index.html#p-27",
+      "fixed_html_path": "releases/public-0.10/works/cb/index.html#p-27",
       "alignment_revision": "sha256:a657df6c361d148c384c13404d14d345806da9da9c49df84d07ee021dc6dbd61",
       "review_state": {
         "human_reviewed": false,
@@ -21984,6 +22255,16 @@
           "source_revision": "sha256:8e23c0fc74883df5a7a9f5c814d5adb9aa0c212dfca1fc9deecfef0e5051ee07",
           "translation_revision": "sha256:ff76a4c2c29f0425bcff21f60d9ae3f0a1b324837ca8151152529e4d53b645dc",
           "alignment_revision": "sha256:a657df6c361d148c384c13404d14d345806da9da9c49df84d07ee021dc6dbd61"
+        },
+        "scoped_ai_review": {
+          "id": "ai-meaning-review-20261203-cb",
+          "scope": "공개 원문과 한국어 번역의 의미 대응",
+          "date": "2026-12-03",
+          "targets": {
+            "source_revision": "sha256:8e23c0fc74883df5a7a9f5c814d5adb9aa0c212dfca1fc9deecfef0e5051ee07",
+            "translation_revision": "sha256:ff76a4c2c29f0425bcff21f60d9ae3f0a1b324837ca8151152529e4d53b645dc",
+            "alignment_revision": "sha256:a657df6c361d148c384c13404d14d345806da9da9c49df84d07ee021dc6dbd61"
+          }
         }
       },
       "rights": {
@@ -21998,9 +22279,9 @@
         "reference": "27",
         "display_reference": "CB 27",
         "edition": "1580년 공인 사본에 1619년 도르트 총회의 개정을 더한 프랑스어 본문. Philip Schaff, Bibliotheca Symbolica Ecclesiae Universalis. The Creeds of Christendom, III권(New York: Harper & Brothers, 1877; 제3판 1882), 383-436쪽. 증거 구절은 Schaff가 프랑스어 본문에 각주로 단 성경 참조이며, 증거 구절 번호는 조항마다 1부터 이어지는 번호다(Schaff의 각주 번호는 쪽마다 새로 시작한다).",
-        "release": "public-0.9",
+        "release": "public-0.10",
         "translation_revision": "sha256:ff76a4c2c29f0425bcff21f60d9ae3f0a1b324837ca8151152529e4d53b645dc",
-        "fixed_path": "releases/public-0.9/works/cb/index.html#p-27"
+        "fixed_path": "releases/public-0.10/works/cb/index.html#p-27"
       }
     },
     {
@@ -22713,7 +22994,7 @@
       "notes": [],
       "work_passage_id": "cb:28",
       "html_path": "works/cb/index.html#p-28",
-      "fixed_html_path": "releases/public-0.9/works/cb/index.html#p-28",
+      "fixed_html_path": "releases/public-0.10/works/cb/index.html#p-28",
       "alignment_revision": "sha256:154f04c584084e7abf65ea6e011bb4f45b77e84f033958f4ce648fddf86eb1ac",
       "review_state": {
         "human_reviewed": false,
@@ -22723,6 +23004,16 @@
           "source_revision": "sha256:95f906cd731d9db9e89a4be06d58763e3b1a78a3ec9040354a7e868889a58393",
           "translation_revision": "sha256:2eeb42db605a62c474c20d093ccfc1c18b58afb3ab2613d838eed38d2ed60000",
           "alignment_revision": "sha256:154f04c584084e7abf65ea6e011bb4f45b77e84f033958f4ce648fddf86eb1ac"
+        },
+        "scoped_ai_review": {
+          "id": "ai-meaning-review-20261203-cb",
+          "scope": "공개 원문과 한국어 번역의 의미 대응",
+          "date": "2026-12-03",
+          "targets": {
+            "source_revision": "sha256:95f906cd731d9db9e89a4be06d58763e3b1a78a3ec9040354a7e868889a58393",
+            "translation_revision": "sha256:2eeb42db605a62c474c20d093ccfc1c18b58afb3ab2613d838eed38d2ed60000",
+            "alignment_revision": "sha256:154f04c584084e7abf65ea6e011bb4f45b77e84f033958f4ce648fddf86eb1ac"
+          }
         }
       },
       "rights": {
@@ -22737,9 +23028,9 @@
         "reference": "28",
         "display_reference": "CB 28",
         "edition": "1580년 공인 사본에 1619년 도르트 총회의 개정을 더한 프랑스어 본문. Philip Schaff, Bibliotheca Symbolica Ecclesiae Universalis. The Creeds of Christendom, III권(New York: Harper & Brothers, 1877; 제3판 1882), 383-436쪽. 증거 구절은 Schaff가 프랑스어 본문에 각주로 단 성경 참조이며, 증거 구절 번호는 조항마다 1부터 이어지는 번호다(Schaff의 각주 번호는 쪽마다 새로 시작한다).",
-        "release": "public-0.9",
+        "release": "public-0.10",
         "translation_revision": "sha256:2eeb42db605a62c474c20d093ccfc1c18b58afb3ab2613d838eed38d2ed60000",
-        "fixed_path": "releases/public-0.9/works/cb/index.html#p-28"
+        "fixed_path": "releases/public-0.10/works/cb/index.html#p-28"
       }
     },
     {
@@ -24145,7 +24436,7 @@
       "notes": [],
       "work_passage_id": "cb:29",
       "html_path": "works/cb/index.html#p-29",
-      "fixed_html_path": "releases/public-0.9/works/cb/index.html#p-29",
+      "fixed_html_path": "releases/public-0.10/works/cb/index.html#p-29",
       "alignment_revision": "sha256:48442f87e5c28ad5c7a7271e9e8ab962a0750211a18fcbbd8346071bdadbd261",
       "review_state": {
         "human_reviewed": false,
@@ -24155,6 +24446,16 @@
           "source_revision": "sha256:441b4c16c32378672e1bba6be6e7fb753fa37c932bbe589e31b2176a3ad690c3",
           "translation_revision": "sha256:64fdfba109b791c85eba7b9d4d85eb5366384d1119732c5d2ab2a614b69b6df5",
           "alignment_revision": "sha256:48442f87e5c28ad5c7a7271e9e8ab962a0750211a18fcbbd8346071bdadbd261"
+        },
+        "scoped_ai_review": {
+          "id": "ai-meaning-review-20261203-cb",
+          "scope": "공개 원문과 한국어 번역의 의미 대응",
+          "date": "2026-12-03",
+          "targets": {
+            "source_revision": "sha256:441b4c16c32378672e1bba6be6e7fb753fa37c932bbe589e31b2176a3ad690c3",
+            "translation_revision": "sha256:64fdfba109b791c85eba7b9d4d85eb5366384d1119732c5d2ab2a614b69b6df5",
+            "alignment_revision": "sha256:48442f87e5c28ad5c7a7271e9e8ab962a0750211a18fcbbd8346071bdadbd261"
+          }
         }
       },
       "rights": {
@@ -24169,9 +24470,9 @@
         "reference": "29",
         "display_reference": "CB 29",
         "edition": "1580년 공인 사본에 1619년 도르트 총회의 개정을 더한 프랑스어 본문. Philip Schaff, Bibliotheca Symbolica Ecclesiae Universalis. The Creeds of Christendom, III권(New York: Harper & Brothers, 1877; 제3판 1882), 383-436쪽. 증거 구절은 Schaff가 프랑스어 본문에 각주로 단 성경 참조이며, 증거 구절 번호는 조항마다 1부터 이어지는 번호다(Schaff의 각주 번호는 쪽마다 새로 시작한다).",
-        "release": "public-0.9",
+        "release": "public-0.10",
         "translation_revision": "sha256:64fdfba109b791c85eba7b9d4d85eb5366384d1119732c5d2ab2a614b69b6df5",
-        "fixed_path": "releases/public-0.9/works/cb/index.html#p-29"
+        "fixed_path": "releases/public-0.10/works/cb/index.html#p-29"
       }
     },
     {
@@ -24650,7 +24951,7 @@
       ],
       "work_passage_id": "cb:30",
       "html_path": "works/cb/index.html#p-30",
-      "fixed_html_path": "releases/public-0.9/works/cb/index.html#p-30",
+      "fixed_html_path": "releases/public-0.10/works/cb/index.html#p-30",
       "alignment_revision": "sha256:1945153660f08f9bc7569d3e7546757e246733c14862bf25e33aa0a8d085b2bc",
       "review_state": {
         "human_reviewed": false,
@@ -24660,6 +24961,16 @@
           "source_revision": "sha256:1fc53d56092488921207c7324ace2e26b54d9c37f1d2d08912063a24e12ef9ec",
           "translation_revision": "sha256:2c5815d4745ff844718033cef5ba34ea3167cccd62f4c7a04872f8cf9c73f94f",
           "alignment_revision": "sha256:1945153660f08f9bc7569d3e7546757e246733c14862bf25e33aa0a8d085b2bc"
+        },
+        "scoped_ai_review": {
+          "id": "ai-meaning-review-20261203-cb",
+          "scope": "공개 원문과 한국어 번역의 의미 대응",
+          "date": "2026-12-03",
+          "targets": {
+            "source_revision": "sha256:1fc53d56092488921207c7324ace2e26b54d9c37f1d2d08912063a24e12ef9ec",
+            "translation_revision": "sha256:2c5815d4745ff844718033cef5ba34ea3167cccd62f4c7a04872f8cf9c73f94f",
+            "alignment_revision": "sha256:1945153660f08f9bc7569d3e7546757e246733c14862bf25e33aa0a8d085b2bc"
+          }
         }
       },
       "rights": {
@@ -24674,9 +24985,9 @@
         "reference": "30",
         "display_reference": "CB 30",
         "edition": "1580년 공인 사본에 1619년 도르트 총회의 개정을 더한 프랑스어 본문. Philip Schaff, Bibliotheca Symbolica Ecclesiae Universalis. The Creeds of Christendom, III권(New York: Harper & Brothers, 1877; 제3판 1882), 383-436쪽. 증거 구절은 Schaff가 프랑스어 본문에 각주로 단 성경 참조이며, 증거 구절 번호는 조항마다 1부터 이어지는 번호다(Schaff의 각주 번호는 쪽마다 새로 시작한다).",
-        "release": "public-0.9",
+        "release": "public-0.10",
         "translation_revision": "sha256:2c5815d4745ff844718033cef5ba34ea3167cccd62f4c7a04872f8cf9c73f94f",
-        "fixed_path": "releases/public-0.9/works/cb/index.html#p-30"
+        "fixed_path": "releases/public-0.10/works/cb/index.html#p-30"
       }
     },
     {
@@ -25336,7 +25647,7 @@
       ],
       "work_passage_id": "cb:31",
       "html_path": "works/cb/index.html#p-31",
-      "fixed_html_path": "releases/public-0.9/works/cb/index.html#p-31",
+      "fixed_html_path": "releases/public-0.10/works/cb/index.html#p-31",
       "alignment_revision": "sha256:fa9ed0e4fadec1072dcfd3b10db97bba9d1a4ed9c44e36a9b132df51cf0a2e37",
       "review_state": {
         "human_reviewed": false,
@@ -25346,6 +25657,16 @@
           "source_revision": "sha256:7712df030c2565c7b2fbf3a3802e8a47a978a68610b14c9dc47c1f544e50307d",
           "translation_revision": "sha256:6695d3e1a2fc80f580452b4502d10d6ff88e8616b470de3fa07a32c71a836da2",
           "alignment_revision": "sha256:fa9ed0e4fadec1072dcfd3b10db97bba9d1a4ed9c44e36a9b132df51cf0a2e37"
+        },
+        "scoped_ai_review": {
+          "id": "ai-meaning-review-20261203-cb",
+          "scope": "공개 원문과 한국어 번역의 의미 대응",
+          "date": "2026-12-03",
+          "targets": {
+            "source_revision": "sha256:7712df030c2565c7b2fbf3a3802e8a47a978a68610b14c9dc47c1f544e50307d",
+            "translation_revision": "sha256:6695d3e1a2fc80f580452b4502d10d6ff88e8616b470de3fa07a32c71a836da2",
+            "alignment_revision": "sha256:fa9ed0e4fadec1072dcfd3b10db97bba9d1a4ed9c44e36a9b132df51cf0a2e37"
+          }
         }
       },
       "rights": {
@@ -25360,9 +25681,9 @@
         "reference": "31",
         "display_reference": "CB 31",
         "edition": "1580년 공인 사본에 1619년 도르트 총회의 개정을 더한 프랑스어 본문. Philip Schaff, Bibliotheca Symbolica Ecclesiae Universalis. The Creeds of Christendom, III권(New York: Harper & Brothers, 1877; 제3판 1882), 383-436쪽. 증거 구절은 Schaff가 프랑스어 본문에 각주로 단 성경 참조이며, 증거 구절 번호는 조항마다 1부터 이어지는 번호다(Schaff의 각주 번호는 쪽마다 새로 시작한다).",
-        "release": "public-0.9",
+        "release": "public-0.10",
         "translation_revision": "sha256:6695d3e1a2fc80f580452b4502d10d6ff88e8616b470de3fa07a32c71a836da2",
-        "fixed_path": "releases/public-0.9/works/cb/index.html#p-31"
+        "fixed_path": "releases/public-0.10/works/cb/index.html#p-31"
       }
     },
     {
@@ -25812,7 +26133,7 @@
       ],
       "work_passage_id": "cb:32",
       "html_path": "works/cb/index.html#p-32",
-      "fixed_html_path": "releases/public-0.9/works/cb/index.html#p-32",
+      "fixed_html_path": "releases/public-0.10/works/cb/index.html#p-32",
       "alignment_revision": "sha256:f52337cd8fe1483f5bc59b4e440db47488210d53d599db80c2f475326080d3ec",
       "review_state": {
         "human_reviewed": false,
@@ -25822,6 +26143,16 @@
           "source_revision": "sha256:b707046d33692186f62a8c0dc7fa4c03cbb8a3003a9d98f8d569e7e758fede45",
           "translation_revision": "sha256:946e583b043ccbdd220feb6bdb1aea71e495d2481e65ba9c2ad42ba3e08a0244",
           "alignment_revision": "sha256:f52337cd8fe1483f5bc59b4e440db47488210d53d599db80c2f475326080d3ec"
+        },
+        "scoped_ai_review": {
+          "id": "ai-meaning-review-20261203-cb",
+          "scope": "공개 원문과 한국어 번역의 의미 대응",
+          "date": "2026-12-03",
+          "targets": {
+            "source_revision": "sha256:b707046d33692186f62a8c0dc7fa4c03cbb8a3003a9d98f8d569e7e758fede45",
+            "translation_revision": "sha256:946e583b043ccbdd220feb6bdb1aea71e495d2481e65ba9c2ad42ba3e08a0244",
+            "alignment_revision": "sha256:f52337cd8fe1483f5bc59b4e440db47488210d53d599db80c2f475326080d3ec"
+          }
         }
       },
       "rights": {
@@ -25836,9 +26167,9 @@
         "reference": "32",
         "display_reference": "CB 32",
         "edition": "1580년 공인 사본에 1619년 도르트 총회의 개정을 더한 프랑스어 본문. Philip Schaff, Bibliotheca Symbolica Ecclesiae Universalis. The Creeds of Christendom, III권(New York: Harper & Brothers, 1877; 제3판 1882), 383-436쪽. 증거 구절은 Schaff가 프랑스어 본문에 각주로 단 성경 참조이며, 증거 구절 번호는 조항마다 1부터 이어지는 번호다(Schaff의 각주 번호는 쪽마다 새로 시작한다).",
-        "release": "public-0.9",
+        "release": "public-0.10",
         "translation_revision": "sha256:946e583b043ccbdd220feb6bdb1aea71e495d2481e65ba9c2ad42ba3e08a0244",
-        "fixed_path": "releases/public-0.9/works/cb/index.html#p-32"
+        "fixed_path": "releases/public-0.10/works/cb/index.html#p-32"
       }
     },
     {
@@ -26407,7 +26738,7 @@
       "notes": [],
       "work_passage_id": "cb:33",
       "html_path": "works/cb/index.html#p-33",
-      "fixed_html_path": "releases/public-0.9/works/cb/index.html#p-33",
+      "fixed_html_path": "releases/public-0.10/works/cb/index.html#p-33",
       "alignment_revision": "sha256:956362257e968e9830fdd3dc874cbb720a5b0bb6d469ac9984f4f3cb2525b30c",
       "review_state": {
         "human_reviewed": false,
@@ -26417,6 +26748,16 @@
           "source_revision": "sha256:9c0569ade86895620cb09255f5c5d90711e7ce966db1ec755a72c4ff48646e98",
           "translation_revision": "sha256:a53cc32dc19bf44f8956f880b802373319232eae4c33026aa7ba03e8e6833be6",
           "alignment_revision": "sha256:956362257e968e9830fdd3dc874cbb720a5b0bb6d469ac9984f4f3cb2525b30c"
+        },
+        "scoped_ai_review": {
+          "id": "ai-meaning-review-20261203-cb",
+          "scope": "공개 원문과 한국어 번역의 의미 대응",
+          "date": "2026-12-03",
+          "targets": {
+            "source_revision": "sha256:9c0569ade86895620cb09255f5c5d90711e7ce966db1ec755a72c4ff48646e98",
+            "translation_revision": "sha256:a53cc32dc19bf44f8956f880b802373319232eae4c33026aa7ba03e8e6833be6",
+            "alignment_revision": "sha256:956362257e968e9830fdd3dc874cbb720a5b0bb6d469ac9984f4f3cb2525b30c"
+          }
         }
       },
       "rights": {
@@ -26431,9 +26772,9 @@
         "reference": "33",
         "display_reference": "CB 33",
         "edition": "1580년 공인 사본에 1619년 도르트 총회의 개정을 더한 프랑스어 본문. Philip Schaff, Bibliotheca Symbolica Ecclesiae Universalis. The Creeds of Christendom, III권(New York: Harper & Brothers, 1877; 제3판 1882), 383-436쪽. 증거 구절은 Schaff가 프랑스어 본문에 각주로 단 성경 참조이며, 증거 구절 번호는 조항마다 1부터 이어지는 번호다(Schaff의 각주 번호는 쪽마다 새로 시작한다).",
-        "release": "public-0.9",
+        "release": "public-0.10",
         "translation_revision": "sha256:a53cc32dc19bf44f8956f880b802373319232eae4c33026aa7ba03e8e6833be6",
-        "fixed_path": "releases/public-0.9/works/cb/index.html#p-33"
+        "fixed_path": "releases/public-0.10/works/cb/index.html#p-33"
       }
     },
     {
@@ -28195,7 +28536,7 @@
       ],
       "work_passage_id": "cb:34",
       "html_path": "works/cb/index.html#p-34",
-      "fixed_html_path": "releases/public-0.9/works/cb/index.html#p-34",
+      "fixed_html_path": "releases/public-0.10/works/cb/index.html#p-34",
       "alignment_revision": "sha256:237473afb218456e9544350018eb467a35c9aed4c2ba966df1e1e1a0db6f3996",
       "review_state": {
         "human_reviewed": false,
@@ -28205,6 +28546,16 @@
           "source_revision": "sha256:a4a379aebe0af122519669ee12e1a0a85138c290353950b4d317979423fcb3bb",
           "translation_revision": "sha256:d6e2eb08e6f4b59904396cfdda056841588c5f89fe86e5bab1e83fdaf4e29715",
           "alignment_revision": "sha256:237473afb218456e9544350018eb467a35c9aed4c2ba966df1e1e1a0db6f3996"
+        },
+        "scoped_ai_review": {
+          "id": "ai-meaning-review-20261203-cb",
+          "scope": "공개 원문과 한국어 번역의 의미 대응",
+          "date": "2026-12-03",
+          "targets": {
+            "source_revision": "sha256:a4a379aebe0af122519669ee12e1a0a85138c290353950b4d317979423fcb3bb",
+            "translation_revision": "sha256:d6e2eb08e6f4b59904396cfdda056841588c5f89fe86e5bab1e83fdaf4e29715",
+            "alignment_revision": "sha256:237473afb218456e9544350018eb467a35c9aed4c2ba966df1e1e1a0db6f3996"
+          }
         }
       },
       "rights": {
@@ -28219,9 +28570,9 @@
         "reference": "34",
         "display_reference": "CB 34",
         "edition": "1580년 공인 사본에 1619년 도르트 총회의 개정을 더한 프랑스어 본문. Philip Schaff, Bibliotheca Symbolica Ecclesiae Universalis. The Creeds of Christendom, III권(New York: Harper & Brothers, 1877; 제3판 1882), 383-436쪽. 증거 구절은 Schaff가 프랑스어 본문에 각주로 단 성경 참조이며, 증거 구절 번호는 조항마다 1부터 이어지는 번호다(Schaff의 각주 번호는 쪽마다 새로 시작한다).",
-        "release": "public-0.9",
+        "release": "public-0.10",
         "translation_revision": "sha256:d6e2eb08e6f4b59904396cfdda056841588c5f89fe86e5bab1e83fdaf4e29715",
-        "fixed_path": "releases/public-0.9/works/cb/index.html#p-34"
+        "fixed_path": "releases/public-0.10/works/cb/index.html#p-34"
       }
     },
     {
@@ -28444,7 +28795,7 @@
               "verse_end": 16
             }
           ],
-          "ko_offset": 1080
+          "ko_offset": 1086
         },
         {
           "marker": "11",
@@ -28470,7 +28821,7 @@
               "verse_end": 11
             }
           ],
-          "ko_offset": 1173
+          "ko_offset": 1179
         },
         {
           "marker": "12",
@@ -28502,7 +28853,7 @@
               "verse_end": 4
             }
           ],
-          "ko_offset": 1321
+          "ko_offset": 1327
         },
         {
           "marker": "13",
@@ -28528,7 +28879,7 @@
               "verse_end": 23
             }
           ],
-          "ko_offset": 1414
+          "ko_offset": 1420
         },
         {
           "marker": "14",
@@ -28560,7 +28911,7 @@
               "verse_end": 14
             }
           ],
-          "ko_offset": 1503
+          "ko_offset": 1509
         },
         {
           "marker": "15",
@@ -28580,7 +28931,7 @@
               "verse_end": 7
             }
           ],
-          "ko_offset": 1649
+          "ko_offset": 1655
         },
         {
           "marker": "16",
@@ -28600,7 +28951,7 @@
               "verse_end": 28
             }
           ],
-          "ko_offset": 1799
+          "ko_offset": 1805
         }
       ],
       "source_locator": {
@@ -29689,11 +30040,11 @@
         ]
       },
       "source_presentation": "reading-text-1",
-      "korean": "우리는 우리 구주 예수 그리스도께서 거룩한 만찬의 성례를 정하시고 제정하셨다고 믿고 고백한다. 이는 그분이 이미 거듭나게 하시어 자기 가족, 곧 자기 교회에 접붙이신 사람들을 먹이고 기르시려는 것이다. 거듭난 사람들은 자기 안에 두 생명을 가지고 있다. 하나는 육체의 생명이요 현세의 생명이니, 그들이 첫 출생 때부터 지니고 온 것으로 모든 사람에게 공통된 생명이다. 다른 하나는 영의 생명이요 하늘의 생명이니, 둘째 출생 때 그들에게 주어진다. 둘째 출생은 복음의 말씀으로 그리스도의 몸과의 교제 가운데 이루어지며, 이 생명은 하나님께서 택하신 자들에게만 공통된 생명이다. 이처럼 하나님께서는 육체의 생명, 땅의 생명을 유지하도록 우리에게 땅의 물질인 떡을 주셨다. 이 떡은 그 일에 알맞으며, 그 생명이 그러하듯 모든 사람에게 공통된 떡이다. 그러나 신자들 안에 있는 영의 생명, 하늘의 생명을 유지하도록 그분은 하늘에서 내려온 살아 있는 떡, 곧 예수 그리스도를 그들에게 보내 주셨다. 그리스도께서는 신자들의 영의 생명을 먹이시고 유지하신다. 그분은 먹힘으로써, 곧 믿음으로 영 안에서 적용되고 받아들여짐으로써 그렇게 하신다. 이 영적이고 하늘에 속한 떡을 우리에게 나타내 보이시려고 그리스도께서는 자기 몸의 성례인 땅의 보이는 떡을 정하시고, 자기 피의 성례로 포도주를 정하셨다. 이는 우리에게 확증하시려는 것이니, 우리가 성례를 손에 받아 쥐고 입으로 먹고 마셔 그것으로 우리 생명이 길러지는 것이 참된 것처럼, 그만큼 참되게 우리가 믿음으로(믿음은 우리 영혼의 손과 입이다) 우리의 유일한 구주이신 그리스도의 참된 몸과 참된 피를 우리 영혼에 받아 우리 영의 생명으로 삼는다는 것이다. 예수 그리스도께서 자기 성례를 헛되이 우리에게 맡기지 않으셨다는 것은 확실하다. 그러므로 그분은 이 거룩한 표들로 우리에게 나타내 보이시는 모든 것을 우리 안에서 이루신다. 그 방식은 우리 지성을 넘어서 우리가 헤아릴 수 없으며, 하나님의 영의 일하심이 감추어져 있고 헤아릴 수 없는 것과 같다. 그러나 먹는 것이 그리스도 자신의 자연적인 몸이라고 말해도 우리는 틀리지 않으며, 마시는 것이 그분 자신의 피라고 말해도 틀리지 않는다. 다만 우리가 그것을 먹는 것은 입으로가 아니라, 믿음으로 영으로 먹는 것이다. 그러므로 예수 그리스도께서는 하늘에서 자기 아버지 하나님 오른편에 언제나 앉아 계시며, 그렇다고 해서 믿음으로 자신을 우리에게 나누어 주시기를 그치지 않으신다. 이 잔치는 영적인 식탁이며, 거기서 그리스도께서는 자기의 모든 좋은 것과 함께 자신을 우리에게 나누어 주신다. 또 그 식탁에서 우리가 그분 자신과 그분의 죽음과 고난의 공로를 누리게 하시며, 자기 살을 먹게 하심으로 우리의 가련하고 비탄에 잠긴 영혼을 먹이시고 강하게 하시고 위로하시며, 자기 피를 마시게 하심으로 그 영혼을 가볍게 하시고 새 힘을 주신다. 또 성례는 그것이 나타내는 실체와 결합되어 있지만, 모든 사람이 이 두 가지를 함께 받는 것은 아니다. 악인은 성례를 받기는 하나 자기 정죄에 이르게 받으며, 성례의 진리는 받지 못한다. 유다와 마술사 시몬이 둘 다 성례를 받기는 하였으나 거기서 나타내는 그리스도는 받지 못한 것과 같다. 그리스도께서는 신자들에게만 자신을 나누어 주신다. 끝으로 우리는 하나님의 백성의 모임에서 겸손과 경외로 이 거룩한 성례를 받는다. 우리는 감사하며 우리 가운데서 우리 구주 그리스도의 죽음을 거룩하게 기념하고, 거기서 우리 믿음과 기독교 신앙을 고백한다. 그러므로 누구든지 자신을 잘 살피지 않고서는 나아와서는 안 된다. 이 떡을 먹고 이 잔을 마시다가 자기 심판을 먹고 마시지 않게 하려는 것이다. 요컨대 우리는 이 거룩한 성례를 사용함으로써 하나님과 이웃을 향한 뜨거운 사랑을 품도록 감동된다. 이에 관하여 우리는 사람들이 성례에 덧붙이고 섞어 놓은 모든 혼란스러운 것과 정죄받아 마땅한 고안물을 성례를 더럽히는 것으로 여겨 배격한다. 또 우리는 그리스도와 그분의 사도들이 이에 관하여 우리에게 가르친 질서로 만족해야 하고, 그들이 말한 대로 말해야 한다고 말한다.",
-      "translation_revision": "sha256:08d6bf47bd59834245c279ef3f338e4ec4092661638176f0f4485cdf96c06657",
+      "korean": "우리는 우리 구주 예수 그리스도께서 거룩한 만찬의 성례를 정하시고 제정하셨다고 믿고 고백한다. 이는 그분이 이미 거듭나게 하시어 자기 가족, 곧 자기 교회에 접붙이신 사람들을 먹이고 기르시려는 것이다. 거듭난 사람들은 자기 안에 두 생명을 가지고 있다. 하나는 육체의 생명이요 현세의 생명이니, 그들이 첫 출생 때부터 지니고 온 것으로 모든 사람에게 공통된 생명이다. 다른 하나는 영의 생명이요 하늘의 생명이니, 둘째 출생 때 그들에게 주어진다. 둘째 출생은 복음의 말씀으로 그리스도의 몸과의 교제 가운데 이루어지며, 이 생명은 하나님께서 택하신 자들에게만 공통된 생명이다. 이처럼 하나님께서는 육체의 생명, 땅의 생명을 유지하도록 우리에게 땅의 물질인 떡을 주셨다. 이 떡은 그 일에 알맞으며, 그 생명이 그러하듯 모든 사람에게 공통된 떡이다. 그러나 신자들 안에 있는 영의 생명, 하늘의 생명을 유지하도록 그분은 하늘에서 내려온 살아 있는 떡, 곧 예수 그리스도를 그들에게 보내 주셨다. 그리스도께서는 신자들의 영의 생명을 먹이시고 유지하신다. 그분은 먹힘으로써, 곧 믿음으로 영 안에서 적용되고 받아들여짐으로써 그렇게 하신다. 이 영적이고 하늘에 속한 떡을 우리에게 나타내 보이시려고 그리스도께서는 자기 몸의 성례인 땅의 보이는 떡을 정하시고, 자기 피의 성례로 포도주를 정하셨다. 이는 우리에게 확증하시려는 것이니, 우리가 성례를 손에 받아 쥐고 입으로 먹고 마셔 그것으로 우리 생명이 길러지는 것이 참된 것처럼, 그만큼 참되게 우리가 믿음으로(믿음은 우리 영혼의 손과 입이다) 우리의 유일한 구주이신 그리스도의 참된 몸과 참된 피를 우리 영혼에 받아 우리 영의 생명으로 삼는다는 것이다. 예수 그리스도께서 자기 성례를 헛되이 우리에게 맡기지 않으셨다는 것은 확실하다. 그러므로 그분은 이 거룩한 표들로 우리에게 나타내 보이시는 모든 것을 우리 안에서 이루신다. 그 방식이 우리 지성을 넘어서고 우리가 헤아릴 수 없어도 그러하다. 하나님의 영의 일하심이 감추어져 있고 헤아릴 수 없는 것과 같다. 그러나 먹는 것이 그리스도 자신의 자연적인 몸이라고 말해도 우리는 틀리지 않으며, 마시는 것이 그분 자신의 피라고 말해도 틀리지 않는다. 다만 우리가 그것을 먹는 것은 입으로가 아니라, 믿음으로 영으로 먹는 것이다. 그러므로 예수 그리스도께서는 하늘에서 자기 아버지 하나님 오른편에 언제나 앉아 계시며, 그렇다고 해서 믿음으로 자신을 우리에게 나누어 주시기를 그치지 않으신다. 이 잔치는 영적인 식탁이며, 거기서 그리스도께서는 자기의 모든 좋은 것과 함께 자신을 우리에게 나누어 주신다. 또 그 식탁에서 우리가 그분 자신과 그분의 죽음과 고난의 공로를 누리게 하시며, 자기 살을 먹게 하심으로 우리의 가련하고 비탄에 잠긴 영혼을 먹이시고 강하게 하시고 위로하시며, 자기 피를 마시게 하심으로 그 영혼을 가볍게 하시고 새 힘을 주신다. 또 성례는 그것이 나타내는 실체와 결합되어 있지만, 모든 사람이 이 두 가지를 함께 받는 것은 아니다. 악인은 성례를 받기는 하나 자기 정죄에 이르게 받으며, 성례의 진리는 받지 못한다. 유다와 마술사 시몬이 둘 다 성례를 받기는 하였으나 거기서 나타내는 그리스도는 받지 못한 것과 같다. 그리스도께서는 신자들에게만 자신을 나누어 주신다. 끝으로 우리는 하나님의 백성의 모임에서 겸손과 경외로 이 거룩한 성례를 받는다. 우리는 감사하며 우리 가운데서 우리 구주 그리스도의 죽음을 거룩하게 기념하고, 거기서 우리 믿음과 기독교 신앙을 고백한다. 그러므로 누구든지 자신을 잘 살피지 않고서는 나아와서는 안 된다. 이 떡을 먹고 이 잔을 마시다가 자기 심판을 먹고 마시지 않게 하려는 것이다. 요컨대 우리는 이 거룩한 성례를 사용함으로써 하나님과 이웃을 향한 뜨거운 사랑을 품도록 감동된다. 이에 관하여 우리는 사람들이 성례에 덧붙이고 섞어 놓은 모든 혼란스러운 것과 정죄받아 마땅한 고안물을 성례를 더럽히는 것으로 여겨 배격한다. 또 우리는 그리스도와 그분의 사도들이 이에 관하여 우리에게 가르친 질서로 만족해야 하고, 그들이 말한 대로 말해야 한다고 말한다.",
+      "translation_revision": "sha256:208874ea0edf2ae1d579d81787cb4b602966f6204bb8e108b64987c3ef014114",
       "groups": [
         {
-          "id": "a-d6f809a8227f14e663d4",
+          "id": "a-836a2309d23573b1658a",
           "source_range": [
             0,
             111
@@ -29706,7 +30057,7 @@
           "ko_text": "우리는 우리 구주 예수 그리스도께서 거룩한 만찬의 성례를 정하시고 제정하셨다고 믿고 고백한다."
         },
         {
-          "id": "a-dff40c629da3ebc9fd6c",
+          "id": "a-83481ace8c09d4d0b9d2",
           "source_range": [
             112,
             209
@@ -29719,7 +30070,7 @@
           "ko_text": "이는 그분이 이미 거듭나게 하시어 자기 가족, 곧 자기 교회에 접붙이신 사람들을 먹이고 기르시려는 것이다."
         },
         {
-          "id": "a-bc385cce3a5bd6ff5a56",
+          "id": "a-93c95f6b1838848413f1",
           "source_range": [
             210,
             258
@@ -29732,7 +30083,7 @@
           "ko_text": "거듭난 사람들은 자기 안에 두 생명을 가지고 있다."
         },
         {
-          "id": "a-98924317b9151e54a65c",
+          "id": "a-4885f50402c73a0d41e2",
           "source_range": [
             259,
             368
@@ -29745,7 +30096,7 @@
           "ko_text": "하나는 육체의 생명이요 현세의 생명이니, 그들이 첫 출생 때부터 지니고 온 것으로 모든 사람에게 공통된 생명이다."
         },
         {
-          "id": "a-65082596eb22b7ac83ae",
+          "id": "a-70d9866bb49e699490b2",
           "source_range": [
             369,
             454
@@ -29758,7 +30109,7 @@
           "ko_text": "다른 하나는 영의 생명이요 하늘의 생명이니, 둘째 출생 때 그들에게 주어진다."
         },
         {
-          "id": "a-8f888e82700f76f11645",
+          "id": "a-ee001dff0413684a7b0c",
           "source_range": [
             455,
             531
@@ -29771,7 +30122,7 @@
           "ko_text": "둘째 출생은 복음의 말씀으로 그리스도의 몸과의 교제 가운데 이루어지며,"
         },
         {
-          "id": "a-34bf8b5aae4a623f826c",
+          "id": "a-58029b5064368250d40e",
           "source_range": [
             532,
             579
@@ -29784,7 +30135,7 @@
           "ko_text": "이 생명은 하나님께서 택하신 자들에게만 공통된 생명이다."
         },
         {
-          "id": "a-54e0878fd898cd92b621",
+          "id": "a-72325d992943da0cbe50",
           "source_range": [
             580,
             685
@@ -29797,7 +30148,7 @@
           "ko_text": "이처럼 하나님께서는 육체의 생명, 땅의 생명을 유지하도록 우리에게 땅의 물질인 떡을 주셨다."
         },
         {
-          "id": "a-3fcc23e55222cab7e37e",
+          "id": "a-dbb3c2bdceef72bd576a",
           "source_range": [
             686,
             763
@@ -29810,7 +30161,7 @@
           "ko_text": "이 떡은 그 일에 알맞으며, 그 생명이 그러하듯 모든 사람에게 공통된 떡이다."
         },
         {
-          "id": "a-1e35bec9666a5a1595ae",
+          "id": "a-b177294bd2e156ec17f3",
           "source_range": [
             764,
             846
@@ -29823,7 +30174,7 @@
           "ko_text": "그러나 신자들 안에 있는 영의 생명, 하늘의 생명을 유지하도록"
         },
         {
-          "id": "a-5f13055e8db9f5d87016",
+          "id": "a-70073fb233f99cf81bf5",
           "source_range": [
             847,
             925
@@ -29836,7 +30187,7 @@
           "ko_text": "그분은 하늘에서 내려온 살아 있는 떡, 곧 예수 그리스도를 그들에게 보내 주셨다."
         },
         {
-          "id": "a-727d4a19b7b83c5d76bf",
+          "id": "a-55ef74bacbc8f2d9f8a7",
           "source_range": [
             926,
             986
@@ -29849,7 +30200,7 @@
           "ko_text": "그리스도께서는 신자들의 영의 생명을 먹이시고 유지하신다."
         },
         {
-          "id": "a-7c29b76fd1062ed85320",
+          "id": "a-0ea161a0c870c0389c65",
           "source_range": [
             987,
             1053
@@ -29862,7 +30213,7 @@
           "ko_text": "그분은 먹힘으로써, 곧 믿음으로 영 안에서 적용되고 받아들여짐으로써 그렇게 하신다."
         },
         {
-          "id": "a-e98364a29136a47bb20c",
+          "id": "a-4ef43823022829b97681",
           "source_range": [
             1054,
             1101
@@ -29875,7 +30226,7 @@
           "ko_text": "이 영적이고 하늘에 속한 떡을 우리에게 나타내 보이시려고"
         },
         {
-          "id": "a-828b4f591384b261dc12",
+          "id": "a-7800d238c5f98ee8f2f6",
           "source_range": [
             1102,
             1217
@@ -29888,7 +30239,7 @@
           "ko_text": "그리스도께서는 자기 몸의 성례인 땅의 보이는 떡을 정하시고, 자기 피의 성례로 포도주를 정하셨다."
         },
         {
-          "id": "a-21abfdaa0f93c2f2c8f3",
+          "id": "a-e2d857f360aecc078804",
           "source_range": [
             1218,
             1314
@@ -29901,7 +30252,7 @@
           "ko_text": "이는 우리에게 확증하시려는 것이니, 우리가 성례를 손에 받아 쥐고"
         },
         {
-          "id": "a-fa79b133fc45cb3a99d7",
+          "id": "a-a118dd0206e3ca46b42f",
           "source_range": [
             1315,
             1396
@@ -29914,7 +30265,7 @@
           "ko_text": "입으로 먹고 마셔 그것으로 우리 생명이 길러지는 것이 참된 것처럼,"
         },
         {
-          "id": "a-1d75787e5023c2e6e40d",
+          "id": "a-b662a0f27ea81d3b9996",
           "source_range": [
             1397,
             1466
@@ -29927,7 +30278,7 @@
           "ko_text": "그만큼 참되게 우리가 믿음으로(믿음은 우리 영혼의 손과 입이다)"
         },
         {
-          "id": "a-203f3fa9ab5a5e41c351",
+          "id": "a-017d5551f7fb16a917cf",
           "source_range": [
             1467,
             1582
@@ -29940,7 +30291,7 @@
           "ko_text": "우리의 유일한 구주이신 그리스도의 참된 몸과 참된 피를 우리 영혼에 받아 우리 영의 생명으로 삼는다는 것이다."
         },
         {
-          "id": "a-432507945e1ee7e29e98",
+          "id": "a-c5f8724259830a2b707b",
           "source_range": [
             1583,
             1678
@@ -29953,7 +30304,7 @@
           "ko_text": "예수 그리스도께서 자기 성례를 헛되이 우리에게 맡기지 않으셨다는 것은 확실하다."
         },
         {
-          "id": "a-2be0486a8e2dac508438",
+          "id": "a-6f7f36c7472784dc417c",
           "source_range": [
             1679,
             1755
@@ -29966,339 +30317,339 @@
           "ko_text": "그러므로 그분은 이 거룩한 표들로 우리에게 나타내 보이시는 모든 것을 우리 안에서 이루신다."
         },
         {
-          "id": "a-41a430d37b2e47e609cc",
+          "id": "a-bc6cadeaba2a9e4bf8c1",
           "source_range": [
             1756,
             1838
           ],
           "ko_range": [
             935,
-            966
+            972
           ],
           "source_text": "encore que la manière outrepasse notre entendement, et nous soit incompréhensible,",
-          "ko_text": "그 방식은 우리 지성을 넘어서 우리가 헤아릴 수 없으며,"
+          "ko_text": "그 방식이 우리 지성을 넘어서고 우리가 헤아릴 수 없어도 그러하다."
         },
         {
-          "id": "a-368a5a2031e491acae76",
+          "id": "a-d257c3e1612ee1ea722b",
           "source_range": [
             1839,
             1909
           ],
           "ko_range": [
-            967,
-            1003
+            973,
+            1009
           ],
           "source_text": "comme l'opération de l'Esprit de Dieu est secrète et incompréhensible.",
           "ko_text": "하나님의 영의 일하심이 감추어져 있고 헤아릴 수 없는 것과 같다."
         },
         {
-          "id": "a-ea9d93d0937a8e0dd80b",
+          "id": "a-f4aee75f3a6f5b44ec1c",
           "source_range": [
             1910,
             2018
           ],
           "ko_range": [
-            1004,
-            1049
+            1010,
+            1055
           ],
           "source_text": "Cependant nous ne nous trompons pas en disant que ce qui est mangé est le propre et naturel corps de Christ,",
           "ko_text": "그러나 먹는 것이 그리스도 자신의 자연적인 몸이라고 말해도 우리는 틀리지 않으며,"
         },
         {
-          "id": "a-be890c50f08caa4c761d",
+          "id": "a-9ca09aa4084bdfbdc9de",
           "source_range": [
             2019,
             2052
           ],
           "ko_range": [
-            1050,
-            1080
+            1056,
+            1086
           ],
           "source_text": "et son propre sang ce qui est bu;",
           "ko_text": "마시는 것이 그분 자신의 피라고 말해도 틀리지 않는다."
         },
         {
-          "id": "a-d43a4e8a259f9fcfae7f",
+          "id": "a-5231b98c56f1c05dde23",
           "source_range": [
             2053,
             2145
           ],
           "ko_range": [
-            1081,
-            1124
+            1087,
+            1130
           ],
           "source_text": "mais la manière par laquelle nous le mangeons, n'est pas la bouche mais l'esprit par la foi.",
           "ko_text": "다만 우리가 그것을 먹는 것은 입으로가 아니라, 믿음으로 영으로 먹는 것이다."
         },
         {
-          "id": "a-8e3844ceba39f9f05853",
+          "id": "a-fae279843190429b2785",
           "source_range": [
             2146,
             2232
           ],
           "ko_range": [
-            1125,
-            1173
+            1131,
+            1179
           ],
           "source_text": "Ainsi Jésus-Christ demeure toujours assis à la droite de Dieu son Père dans les cieux,",
           "ko_text": "그러므로 예수 그리스도께서는 하늘에서 자기 아버지 하나님 오른편에 언제나 앉아 계시며,"
         },
         {
-          "id": "a-ad6c86f0fc3385c525b7",
+          "id": "a-236188f3b4d12eec2760",
           "source_range": [
             2233,
             2296
           ],
           "ko_range": [
-            1174,
-            1214
+            1180,
+            1220
           ],
           "source_text": "et ne laisse pas pour cela de se communiquer à nous par la foi.",
           "ko_text": "그렇다고 해서 믿음으로 자신을 우리에게 나누어 주시기를 그치지 않으신다."
         },
         {
-          "id": "a-f55868be55bf8374b0b9",
+          "id": "a-abb882f4d7d5db7f4ede",
           "source_range": [
             2297,
             2394
           ],
           "ko_range": [
-            1215,
-            1276
+            1221,
+            1282
           ],
           "source_text": "Ce banquet est une table spirituelle en laquelle Christ se communique à nous avec tous ses biens,",
           "ko_text": "이 잔치는 영적인 식탁이며, 거기서 그리스도께서는 자기의 모든 좋은 것과 함께 자신을 우리에게 나누어 주신다."
         },
         {
-          "id": "a-2178e3b13295056b6515",
+          "id": "a-c0f17c803a10ee8427e6",
           "source_range": [
             2395,
             2476
           ],
           "ko_range": [
-            1277,
-            1321
+            1283,
+            1327
           ],
           "source_text": "et nous fait jouir en elle, tant de lui-même que du mérite de sa mort et passion,",
           "ko_text": "또 그 식탁에서 우리가 그분 자신과 그분의 죽음과 고난의 공로를 누리게 하시며,"
         },
         {
-          "id": "a-4ae84cc0c394d8b21603",
+          "id": "a-8b0fe77835b945acae9d",
           "source_range": [
             2477,
             2566
           ],
           "ko_range": [
-            1322,
-            1375
+            1328,
+            1381
           ],
           "source_text": "nourrissant, fortifiant et consolant notre pauvre âme désolée, par le manger de sa chair,",
           "ko_text": "자기 살을 먹게 하심으로 우리의 가련하고 비탄에 잠긴 영혼을 먹이시고 강하게 하시고 위로하시며,"
         },
         {
-          "id": "a-d7228c248daa455ad20c",
+          "id": "a-d808b4051b70061a4867",
           "source_range": [
             2567,
             2624
           ],
           "ko_range": [
-            1376,
-            1414
+            1382,
+            1420
           ],
           "source_text": "et la soulageant et recréant par le breuvage de son sang.",
           "ko_text": "자기 피를 마시게 하심으로 그 영혼을 가볍게 하시고 새 힘을 주신다."
         },
         {
-          "id": "a-b70596745c0e68fa612f",
+          "id": "a-97bcabb9c9eb86d2205f",
           "source_range": [
             2625,
             2697
           ],
           "ko_range": [
-            1415,
-            1443
+            1421,
+            1449
           ],
           "source_text": "En outre, bien que les sacrements soient conjoints à la chose signifiée,",
           "ko_text": "또 성례는 그것이 나타내는 실체와 결합되어 있지만,"
         },
         {
-          "id": "a-a51811e60229484226e4",
+          "id": "a-9cc30785cec2ce4a3bf8",
           "source_range": [
             2698,
             2759
           ],
           "ko_range": [
-            1444,
-            1472
+            1450,
+            1478
           ],
           "source_text": "ils ne sont pas toutefois reçus de tous avec ces deux choses:",
           "ko_text": "모든 사람이 이 두 가지를 함께 받는 것은 아니다."
         },
         {
-          "id": "a-6b1cb28ce6cd8265d99a",
+          "id": "a-eae0c8b8506d5d494e26",
           "source_range": [
             2760,
             2813
           ],
           "ko_range": [
-            1473,
-            1503
+            1479,
+            1509
           ],
           "source_text": "le méchant prend bien le sacrement à sa condamnation;",
           "ko_text": "악인은 성례를 받기는 하나 자기 정죄에 이르게 받으며,"
         },
         {
-          "id": "a-fbb30fa13cc0ac8f6675",
+          "id": "a-b456739df16ff9f1f34e",
           "source_range": [
             2814,
             2859
           ],
           "ko_range": [
-            1504,
-            1519
+            1510,
+            1525
           ],
           "source_text": "mais il ne reçoit pas la vérité du sacrement;",
           "ko_text": "성례의 진리는 받지 못한다."
         },
         {
-          "id": "a-1ecf8a2050cdd7e82019",
+          "id": "a-0558eb0a3f4f68726379",
           "source_range": [
             2860,
             2932
           ],
           "ko_range": [
-            1520,
-            1548
+            1526,
+            1554
           ],
           "source_text": "comme Judas et Simon le magicien recevaient bien tous deux le sacrement,",
           "ko_text": "유다와 마술사 시몬이 둘 다 성례를 받기는 하였으나"
         },
         {
-          "id": "a-6da5c3cf24083a51ee67",
+          "id": "a-184f7577174524580c55",
           "source_range": [
             2933,
             3018
           ],
           "ko_range": [
-            1549,
-            1604
+            1555,
+            1610
           ],
           "source_text": "mais non pas Christ, qui y est signifié: ce qui est seulement communiqué aux fidèles.",
           "ko_text": "거기서 나타내는 그리스도는 받지 못한 것과 같다. 그리스도께서는 신자들에게만 자신을 나누어 주신다."
         },
         {
-          "id": "a-d95f28a6ab5aee4cdc9b",
+          "id": "a-29da475ee23b3d05a996",
           "source_range": [
             3019,
             3123
           ],
           "ko_range": [
-            1605,
-            1649
+            1611,
+            1655
           ],
           "source_text": "Finalement nous recevons le saint sacrement en l'assemblée du peuple de Dieu avec humilité et révérence,",
           "ko_text": "끝으로 우리는 하나님의 백성의 모임에서 겸손과 경외로 이 거룩한 성례를 받는다."
         },
         {
-          "id": "a-9fe2d55930d9baca4196",
+          "id": "a-5eaa473db3a7325f9a78",
           "source_range": [
             3124,
             3223
           ],
           "ko_range": [
-            1650,
-            1693
+            1656,
+            1699
           ],
           "source_text": "en faisant entre nous une sainte mémoire de la mort de Christ notre Sauveur avec actions de grâces,",
           "ko_text": "우리는 감사하며 우리 가운데서 우리 구주 그리스도의 죽음을 거룩하게 기념하고,"
         },
         {
-          "id": "a-99e0aade1b97d38dc410",
+          "id": "a-b004e6182133903c677c",
           "source_range": [
             3224,
             3284
           ],
           "ko_range": [
-            1694,
-            1718
+            1700,
+            1724
           ],
           "source_text": "et y faisons confession de notre foi et religion chrétienne.",
           "ko_text": "거기서 우리 믿음과 기독교 신앙을 고백한다."
         },
         {
-          "id": "a-1a70061e9bc23a325d35",
+          "id": "a-a2d1e396cf59638fa41c",
           "source_range": [
             3285,
             3364
           ],
           "ko_range": [
-            1719,
-            1755
+            1725,
+            1761
           ],
           "source_text": "C'est pourquoi nul ne se doit présenter qu'il ne se soit bien éprouvé soi-même,",
           "ko_text": "그러므로 누구든지 자신을 잘 살피지 않고서는 나아와서는 안 된다."
         },
         {
-          "id": "a-23e43be97cbdfddf44df",
+          "id": "a-9178c14db18a1a61a6cd",
           "source_range": [
             3365,
             3460
           ],
           "ko_range": [
-            1756,
-            1799
+            1762,
+            1805
           ],
           "source_text": "de peur qu'en mangeant de ce pain, et buvant de cette coupe, il ne mange et boive son jugement.",
           "ko_text": "이 떡을 먹고 이 잔을 마시다가 자기 심판을 먹고 마시지 않게 하려는 것이다."
         },
         {
-          "id": "a-82be0e810d70edb1c309",
+          "id": "a-b1a42b343700fa29e266",
           "source_range": [
             3461,
             3565
           ],
           "ko_range": [
-            1800,
-            1854
+            1806,
+            1860
           ],
           "source_text": "Bref, nous sommes par l'usage de ce saint sacrement émus à un ardent amour envers Dieu et nos prochains.",
           "ko_text": "요컨대 우리는 이 거룩한 성례를 사용함으로써 하나님과 이웃을 향한 뜨거운 사랑을 품도록 감동된다."
         },
         {
-          "id": "a-eecf926799013ab48e99",
+          "id": "a-11e0b6eefce030d3ff6e",
           "source_range": [
             3566,
             3709
           ],
           "ko_range": [
-            1855,
-            1933
+            1861,
+            1939
           ],
           "source_text": "En quoi nous rejetons toutes les brouilleries et inventions damnables que les hommes ont ajoutées et mêlées aux sacrements, comme profanations,",
           "ko_text": "이에 관하여 우리는 사람들이 성례에 덧붙이고 섞어 놓은 모든 혼란스러운 것과 정죄받아 마땅한 고안물을 성례를 더럽히는 것으로 여겨 배격한다."
         },
         {
-          "id": "a-7f738cf7d5853defdbf3",
+          "id": "a-a94c7a81c085f5f00602",
           "source_range": [
             3710,
             3802
           ],
           "ko_range": [
-            1934,
-            1983
+            1940,
+            1989
           ],
           "source_text": "et disons qu'on se doit contenter de l'ordre que Christ et ses Apôtres nous en ont enseigné,",
           "ko_text": "또 우리는 그리스도와 그분의 사도들이 이에 관하여 우리에게 가르친 질서로 만족해야 하고,"
         },
         {
-          "id": "a-a3bafbaeb59c87e284b8",
+          "id": "a-18c877df00f0ea481140",
           "source_range": [
             3803,
             3836
           ],
           "ko_range": [
-            1984,
-            2006
+            1990,
+            2012
           ],
           "source_text": "et parler comme ils en ont parlé.",
           "ko_text": "그들이 말한 대로 말해야 한다고 말한다."
@@ -30317,16 +30668,26 @@
       ],
       "work_passage_id": "cb:35",
       "html_path": "works/cb/index.html#p-35",
-      "fixed_html_path": "releases/public-0.9/works/cb/index.html#p-35",
-      "alignment_revision": "sha256:6c0a46726a423cded9a5cf91861d16951a4a5d9a7c050ca4e4917903ee8f254e",
+      "fixed_html_path": "releases/public-0.10/works/cb/index.html#p-35",
+      "alignment_revision": "sha256:743093a961409aa7db2ba2c08847247f866dce1eb8a8a4b7abbbdacc21a59c10",
       "review_state": {
         "human_reviewed": false,
         "translation": "ai_authored",
         "source_check": "printed_scan_collation",
         "targets": {
           "source_revision": "sha256:7417b8d2340cf02ecda4b072b3182c327a2ccb591d8b62c596d92459743fa139",
-          "translation_revision": "sha256:08d6bf47bd59834245c279ef3f338e4ec4092661638176f0f4485cdf96c06657",
-          "alignment_revision": "sha256:6c0a46726a423cded9a5cf91861d16951a4a5d9a7c050ca4e4917903ee8f254e"
+          "translation_revision": "sha256:208874ea0edf2ae1d579d81787cb4b602966f6204bb8e108b64987c3ef014114",
+          "alignment_revision": "sha256:743093a961409aa7db2ba2c08847247f866dce1eb8a8a4b7abbbdacc21a59c10"
+        },
+        "scoped_ai_review": {
+          "id": "ai-meaning-review-20261203-cb",
+          "scope": "공개 원문과 한국어 번역의 의미 대응",
+          "date": "2026-12-03",
+          "targets": {
+            "source_revision": "sha256:7417b8d2340cf02ecda4b072b3182c327a2ccb591d8b62c596d92459743fa139",
+            "translation_revision": "sha256:208874ea0edf2ae1d579d81787cb4b602966f6204bb8e108b64987c3ef014114",
+            "alignment_revision": "sha256:743093a961409aa7db2ba2c08847247f866dce1eb8a8a4b7abbbdacc21a59c10"
+          }
         }
       },
       "rights": {
@@ -30341,9 +30702,9 @@
         "reference": "35",
         "display_reference": "CB 35",
         "edition": "1580년 공인 사본에 1619년 도르트 총회의 개정을 더한 프랑스어 본문. Philip Schaff, Bibliotheca Symbolica Ecclesiae Universalis. The Creeds of Christendom, III권(New York: Harper & Brothers, 1877; 제3판 1882), 383-436쪽. 증거 구절은 Schaff가 프랑스어 본문에 각주로 단 성경 참조이며, 증거 구절 번호는 조항마다 1부터 이어지는 번호다(Schaff의 각주 번호는 쪽마다 새로 시작한다).",
-        "release": "public-0.9",
-        "translation_revision": "sha256:08d6bf47bd59834245c279ef3f338e4ec4092661638176f0f4485cdf96c06657",
-        "fixed_path": "releases/public-0.9/works/cb/index.html#p-35"
+        "release": "public-0.10",
+        "translation_revision": "sha256:208874ea0edf2ae1d579d81787cb4b602966f6204bb8e108b64987c3ef014114",
+        "fixed_path": "releases/public-0.10/works/cb/index.html#p-35"
       }
     },
     {
@@ -31284,7 +31645,7 @@
       ],
       "work_passage_id": "cb:36",
       "html_path": "works/cb/index.html#p-36",
-      "fixed_html_path": "releases/public-0.9/works/cb/index.html#p-36",
+      "fixed_html_path": "releases/public-0.10/works/cb/index.html#p-36",
       "alignment_revision": "sha256:5d2652a5c6f273cb95268de3ea8897bf8ffb6bd63cda001f8e3b6a5b7fa47d3c",
       "review_state": {
         "human_reviewed": false,
@@ -31294,6 +31655,16 @@
           "source_revision": "sha256:fe6c9ff3a5587e0bb8292c691ed40c33cf6b97696bba5a059af711f90549a0c6",
           "translation_revision": "sha256:b24efd4d9b103ffa1cadd1bcd8166d459d1930a3539aab34bc4944ec2ce660cb",
           "alignment_revision": "sha256:5d2652a5c6f273cb95268de3ea8897bf8ffb6bd63cda001f8e3b6a5b7fa47d3c"
+        },
+        "scoped_ai_review": {
+          "id": "ai-meaning-review-20261203-cb",
+          "scope": "공개 원문과 한국어 번역의 의미 대응",
+          "date": "2026-12-03",
+          "targets": {
+            "source_revision": "sha256:fe6c9ff3a5587e0bb8292c691ed40c33cf6b97696bba5a059af711f90549a0c6",
+            "translation_revision": "sha256:b24efd4d9b103ffa1cadd1bcd8166d459d1930a3539aab34bc4944ec2ce660cb",
+            "alignment_revision": "sha256:5d2652a5c6f273cb95268de3ea8897bf8ffb6bd63cda001f8e3b6a5b7fa47d3c"
+          }
         }
       },
       "rights": {
@@ -31308,9 +31679,9 @@
         "reference": "36",
         "display_reference": "CB 36",
         "edition": "1580년 공인 사본에 1619년 도르트 총회의 개정을 더한 프랑스어 본문. Philip Schaff, Bibliotheca Symbolica Ecclesiae Universalis. The Creeds of Christendom, III권(New York: Harper & Brothers, 1877; 제3판 1882), 383-436쪽. 증거 구절은 Schaff가 프랑스어 본문에 각주로 단 성경 참조이며, 증거 구절 번호는 조항마다 1부터 이어지는 번호다(Schaff의 각주 번호는 쪽마다 새로 시작한다).",
-        "release": "public-0.9",
+        "release": "public-0.10",
         "translation_revision": "sha256:b24efd4d9b103ffa1cadd1bcd8166d459d1930a3539aab34bc4944ec2ce660cb",
-        "fixed_path": "releases/public-0.9/works/cb/index.html#p-36"
+        "fixed_path": "releases/public-0.10/works/cb/index.html#p-36"
       }
     },
     {
@@ -33291,7 +33662,7 @@
       ],
       "work_passage_id": "cb:37",
       "html_path": "works/cb/index.html#p-37",
-      "fixed_html_path": "releases/public-0.9/works/cb/index.html#p-37",
+      "fixed_html_path": "releases/public-0.10/works/cb/index.html#p-37",
       "alignment_revision": "sha256:c6b7076f9f5d353adf66aa0384024e862b0b318be9153dd3dadd9aa4a428062d",
       "review_state": {
         "human_reviewed": false,
@@ -33301,6 +33672,16 @@
           "source_revision": "sha256:5a06786b8b43a94ecaef301009bd5e982f816d73a7d5cb5c1167d2b4a165aab8",
           "translation_revision": "sha256:438a7afaef3f3a5e0458606522fad9a867314505e794ca6a14532e760d785a9e",
           "alignment_revision": "sha256:c6b7076f9f5d353adf66aa0384024e862b0b318be9153dd3dadd9aa4a428062d"
+        },
+        "scoped_ai_review": {
+          "id": "ai-meaning-review-20261203-cb",
+          "scope": "공개 원문과 한국어 번역의 의미 대응",
+          "date": "2026-12-03",
+          "targets": {
+            "source_revision": "sha256:5a06786b8b43a94ecaef301009bd5e982f816d73a7d5cb5c1167d2b4a165aab8",
+            "translation_revision": "sha256:438a7afaef3f3a5e0458606522fad9a867314505e794ca6a14532e760d785a9e",
+            "alignment_revision": "sha256:c6b7076f9f5d353adf66aa0384024e862b0b318be9153dd3dadd9aa4a428062d"
+          }
         }
       },
       "rights": {
@@ -33315,12 +33696,327 @@
         "reference": "37",
         "display_reference": "CB 37",
         "edition": "1580년 공인 사본에 1619년 도르트 총회의 개정을 더한 프랑스어 본문. Philip Schaff, Bibliotheca Symbolica Ecclesiae Universalis. The Creeds of Christendom, III권(New York: Harper & Brothers, 1877; 제3판 1882), 383-436쪽. 증거 구절은 Schaff가 프랑스어 본문에 각주로 단 성경 참조이며, 증거 구절 번호는 조항마다 1부터 이어지는 번호다(Schaff의 각주 번호는 쪽마다 새로 시작한다).",
-        "release": "public-0.9",
+        "release": "public-0.10",
         "translation_revision": "sha256:438a7afaef3f3a5e0458606522fad9a867314505e794ca6a14532e760d785a9e",
-        "fixed_path": "releases/public-0.9/works/cb/index.html#p-37"
+        "fixed_path": "releases/public-0.10/works/cb/index.html#p-37"
       }
     }
   ],
   "source_presentation": "reading-text-1",
+  "validation_records": [
+    {
+      "id": "ai-meaning-review-20261203-cb",
+      "scope": "공개 원문과 한국어 번역의 의미 대응",
+      "date": "2026-12-03",
+      "reviewer_type": "AI",
+      "human_reviewed": false,
+      "passages": [
+        {
+          "ref": "title",
+          "targets": {
+            "source_revision": "sha256:951ebe3098b55a30d65bddc89a180c33610b275c9cb6904c70cd319761c95572",
+            "translation_revision": "sha256:51cd32dceca0a4d3a287171c764115f8d30ff2cf8044836648907d057665e0af",
+            "alignment_revision": "sha256:79897550b51a9513ffcce6f2e36618c089f2200db674bcb730d33c0caa3aaaf1"
+          }
+        },
+        {
+          "ref": "1",
+          "targets": {
+            "source_revision": "sha256:e168394308e9acaa97c52bccc68cf78b2938fe848061d4467c14aeb19453a8a6",
+            "translation_revision": "sha256:2e6ec24fb6ba676716e8cc21ed582d1e678bcfbeab9c524700d4e339aae34f11",
+            "alignment_revision": "sha256:46ddcb92a174f879376aa72bccccc40204185915c3719b5dcfedd9174ca351ed"
+          }
+        },
+        {
+          "ref": "2",
+          "targets": {
+            "source_revision": "sha256:7377c9eb486a93a7009327393d0f4c5cdeb6a4166b6e55e272df73c28dcad050",
+            "translation_revision": "sha256:5c463bb4657c36c564a2780b42912e1cf6296ed7aec748f7bc5264fcef8c5bea",
+            "alignment_revision": "sha256:6d2456198557166fc95cd3a15a9e48a8465e2258499047655d7bda046cfd77f7"
+          }
+        },
+        {
+          "ref": "3",
+          "targets": {
+            "source_revision": "sha256:88dbe65b0216a150340f585766e2e848faba986f5ec1ae74de00fc1caa857c67",
+            "translation_revision": "sha256:24cfc6976dcfc1db69e836a38bc1949b1bf7851997d9e48330aacbc31a8baec2",
+            "alignment_revision": "sha256:a8b3e5aca94944edbf0fc759bc0c5e91c0fa72ad3a17d0696ec9cc3c1ae102e5"
+          }
+        },
+        {
+          "ref": "4",
+          "targets": {
+            "source_revision": "sha256:f424b2a3d4d095319a6f41da0bb9c93b04a57030ca9786209e8a4da4c60daa23",
+            "translation_revision": "sha256:ac8bc21ebeb4707acb11b7937ae31acc0ecc578525a5492dc42ba3e336349812",
+            "alignment_revision": "sha256:c4fae4e646937c3bce03de4cbe82143eb06a2c6216fbacd0fc0a8feb500cd7e8"
+          }
+        },
+        {
+          "ref": "5",
+          "targets": {
+            "source_revision": "sha256:7c199c5a4899a4f39a27363bea99d9b5a4be4fe41d098d6bd3ae9f97f0e8e7c7",
+            "translation_revision": "sha256:0851ebf1b25213bd4b50e756622a3969c027c2cca029b3db9e5b2f0db01c7404",
+            "alignment_revision": "sha256:2d18dbc134ea950fb55996352c42fc77b93c09e243f27f796851c5a9cfa08661"
+          }
+        },
+        {
+          "ref": "6",
+          "targets": {
+            "source_revision": "sha256:620c6ec8e4641003319251ffbc8dfe11841a6b9b7f33e4d96ea65c4f054d14bc",
+            "translation_revision": "sha256:6e9e260cbb49eff65a1e22351798b5c1a48b7495ff7fe5aa67e0d4813c65bd82",
+            "alignment_revision": "sha256:857e25d3bdea54e291158950cb2a037374bba554422184563a789a6975e25184"
+          }
+        },
+        {
+          "ref": "7",
+          "targets": {
+            "source_revision": "sha256:517b654c4580c0834107c8ed20ee8ad87009fa1afbe7a76c5ef0d76d15825f60",
+            "translation_revision": "sha256:2dbb80f7e7481e123102cb13166beca59877668428f8ad20ef6cf0f16b196712",
+            "alignment_revision": "sha256:04a503dd357b10300520d3be0ad1f82aa80ab7e0735a4657287fb54ca6119127"
+          }
+        },
+        {
+          "ref": "8",
+          "targets": {
+            "source_revision": "sha256:2666de495ebb006098d315fbcec2c3d710f22471c6ab09e68b8ccd8c40be6ae5",
+            "translation_revision": "sha256:8288dd97d743f606b16a047c266cf018f1fc73fa7a2509d81a8a506ded632a09",
+            "alignment_revision": "sha256:25579fc8e6a6e143a2fc3bb1ed83382396e59e0f9e4e49c15e1e52c99669a243"
+          }
+        },
+        {
+          "ref": "9",
+          "targets": {
+            "source_revision": "sha256:bd53a82353776fdb18be7988a912d2a766a4a7dc6775e8782bfa7de3dcc6ef83",
+            "translation_revision": "sha256:2d5ca8deb5eaacf4e98ad8f0c10516454ab59bf46e4d61f1708160e29504db03",
+            "alignment_revision": "sha256:39d73d637104ff233b13a0b5f4078d3db036d4eb3dfed8b5077e6fc4570e4ee2"
+          }
+        },
+        {
+          "ref": "10",
+          "targets": {
+            "source_revision": "sha256:92c7160e479420db943ea0da8d2cdabed50c35c712fa1c27e0af996925ba3ed0",
+            "translation_revision": "sha256:1c65c0a4e77edc64bb15b912ea8510314354f816ea66d828d8ee006f3e21469e",
+            "alignment_revision": "sha256:8f864927166e983a31fac944b8034d586f7577e84f4bc03efd78f294955d4ec8"
+          }
+        },
+        {
+          "ref": "11",
+          "targets": {
+            "source_revision": "sha256:93c236dfa42eaa74738a3a9c290546cef78f8ea69e3771957e038226843864d5",
+            "translation_revision": "sha256:513514e5630d6aa03c935cb24a3a67f07fced10ef0b202a00eb2862f5a632997",
+            "alignment_revision": "sha256:a2866fd4afc1aac1d7f4cab978fe187ef59c25c1e954cd19e66435a371a66e64"
+          }
+        },
+        {
+          "ref": "12",
+          "targets": {
+            "source_revision": "sha256:a24a79c130bdb8466601dbd4f20367a9b32f74f08160e1d4c9ea3b93f19270d8",
+            "translation_revision": "sha256:794f0c1f4333575cebe87680e07ceb030d48278eaf6f5ef7447eb5a984ac88cd",
+            "alignment_revision": "sha256:c3ac567d690a9ed25729d7b1a84f3559b7e9c35f287bb00ba14dbe1a4e2001a3"
+          }
+        },
+        {
+          "ref": "13",
+          "targets": {
+            "source_revision": "sha256:0ff9a03737082a0d9f32adda1ec5f031ad188dff12d59c77a00a38f78777cc31",
+            "translation_revision": "sha256:25c2d8a2080495cd996198e2052a53c1e6c17d1fa67fa1301d8fda082ba4f3d1",
+            "alignment_revision": "sha256:d7d2c39cfdad7220059a38af6e852ed3baa7a1620fd07f46fbc7fa3336e30763"
+          }
+        },
+        {
+          "ref": "14",
+          "targets": {
+            "source_revision": "sha256:7cddd1760942cd5500cbc017c1ff7d03a6d5bd2e838af932d08e7bd19521f248",
+            "translation_revision": "sha256:75124cb5860da266cdee3d652edbe9eea4a3ec3a65eb03698200aaadf6fb721f",
+            "alignment_revision": "sha256:fdacbc580389cae6a11a202d4bacbec6dba6d5804bbb8484939cf76133098a51"
+          }
+        },
+        {
+          "ref": "15",
+          "targets": {
+            "source_revision": "sha256:75fb15fe417dc7a550b51231e90cff5493a68593fdceafa0041cb5a7af402b2f",
+            "translation_revision": "sha256:896f41fc78bd3319a80169ec75f7e6347fc2446bc1edd05d38b5800014340f38",
+            "alignment_revision": "sha256:930d195b3729520aa15e65b15c0d5990a49f2def2e4d29826b42d6211b998513"
+          }
+        },
+        {
+          "ref": "16",
+          "targets": {
+            "source_revision": "sha256:07cf2db6f22d7b4b0f7c6f7cf019331cea92e8cfe0b9957cce29e581cdbcba6a",
+            "translation_revision": "sha256:5b9a005fef71c3254b261dbde322a3add0870cacecfd3154e5bb6f4b2484d253",
+            "alignment_revision": "sha256:ed8b9884a91dc9626c7643bfb90c03958cc20238e86ebda706525479dba53004"
+          }
+        },
+        {
+          "ref": "17",
+          "targets": {
+            "source_revision": "sha256:0eddbcde96b7400a3939f1f0efbbbf05f40f3a02fd91313ac5b84d6a414e4943",
+            "translation_revision": "sha256:d40677453e817c313540297df6e33cf1544bcfaa52ae86eb6fafbb7cb1a864d6",
+            "alignment_revision": "sha256:f4d782c879ee6243f062af89870aef3c9c5af1a5851997c80082af4a33fa8afc"
+          }
+        },
+        {
+          "ref": "18",
+          "targets": {
+            "source_revision": "sha256:0b5dece2e06bd15fc506980710966cc90758f0958bd50200fbb97a69b442746d",
+            "translation_revision": "sha256:42c6e04249d87af62dfbd57e46ada410b00bb0dea4bcdff5f4dc2709fc23e10d",
+            "alignment_revision": "sha256:dd14dc67228b190409249653cc648e2c02ea9f4f0cb2ec33d6655dfa5f9e8c33"
+          }
+        },
+        {
+          "ref": "19",
+          "targets": {
+            "source_revision": "sha256:05f8815de511483ab500770883aac800c9c47ea3c7e84abf749b89dffab186e7",
+            "translation_revision": "sha256:59007aecbd41994044700fb9cc0defb039a9c2dbaef8869ef197c37e63003d0d",
+            "alignment_revision": "sha256:99ee8bdb33770a1fa0eb215400bce5346dcca50edffa201d3e3d42bb0275235e"
+          }
+        },
+        {
+          "ref": "20",
+          "targets": {
+            "source_revision": "sha256:878dbbb6b10157346316f2fa04ec25b7787bdf9e65fd57016eeb7979aa164efd",
+            "translation_revision": "sha256:88dab063d02486052f5f94cf5860a7c181395aa127cb6cf9fdc26183e6a1e991",
+            "alignment_revision": "sha256:4a49072b3e1f2fa0b78b2a544d01f8a91a608a111fa406e90df5706db8ababd0"
+          }
+        },
+        {
+          "ref": "21",
+          "targets": {
+            "source_revision": "sha256:7cea607ff04368a0d807c00331ef4ec2cf5b736a0cd4a658f15df81da93f53fe",
+            "translation_revision": "sha256:98ea01425898c416e8fbe12a93bb305a2c08b72c49f8183595d3e72164c2523a",
+            "alignment_revision": "sha256:224a5c3576a49bb148e39ed7816a277df9337d094750774c828ecd25804c5b03"
+          }
+        },
+        {
+          "ref": "22",
+          "targets": {
+            "source_revision": "sha256:a4478f93eda9a65bb73224fe3d92814bf83adec73a5c6f3c2924378bf24dcf46",
+            "translation_revision": "sha256:83fe0b812001ef923a785fa684acf355c6e621a00d6d34c0970f6aa912255785",
+            "alignment_revision": "sha256:e954b5f5ff370c771976b17ba47d88fad9e0959098f255607a0fec065a079a9c"
+          }
+        },
+        {
+          "ref": "23",
+          "targets": {
+            "source_revision": "sha256:0ce44362ee29d544dfa4d77a83b9aa043cd43b8f7cc86b3a8deea11b187871a1",
+            "translation_revision": "sha256:085343abedc411d4da55db9ba8ec106bd52e80fbce47af8826cad4d5b3e0e59e",
+            "alignment_revision": "sha256:a8c72cd545e8eb3f533524c189234b6126d0c88d9ef401b93958e4c995bb36f9"
+          }
+        },
+        {
+          "ref": "24",
+          "targets": {
+            "source_revision": "sha256:5dbf4288ba2304a0ba6b982648e91f6b112db36570c9cd426ed7f24be71075de",
+            "translation_revision": "sha256:87589527adb5b916236b66cbcd5a4baa70c3f42463fe72333523371afe811bcf",
+            "alignment_revision": "sha256:63079207a9af19a35cf6ad4333e62d69659193829e60b357c96398a6f7d20f75"
+          }
+        },
+        {
+          "ref": "25",
+          "targets": {
+            "source_revision": "sha256:71130fa4a7ef021a2a7b9d084be3ccbe5a211c8ac7b16db8e0d7f1d7f6ef1ccc",
+            "translation_revision": "sha256:800f2cc3bb22303ed593c424dc3c81025ff13904ad48e2f8976c8326a6241fe0",
+            "alignment_revision": "sha256:5ec27f84627b42ce15e534b5d7093c6a317126716dbcb6afa3e386dfeb76f2c3"
+          }
+        },
+        {
+          "ref": "26",
+          "targets": {
+            "source_revision": "sha256:b388dc8809a5e6cbc4a5ecf2aa542c21c9b473b12b73fb7822b7074d415226fe",
+            "translation_revision": "sha256:d23f13bb170b69d4b40ad9c540531012f00ca639fd9017dbb09a16540215bbdd",
+            "alignment_revision": "sha256:25dc4e62a2d59ac118b7720abfb6beb8c62c7298b11b0ece61afcd9acee6bfcd"
+          }
+        },
+        {
+          "ref": "27",
+          "targets": {
+            "source_revision": "sha256:8e23c0fc74883df5a7a9f5c814d5adb9aa0c212dfca1fc9deecfef0e5051ee07",
+            "translation_revision": "sha256:ff76a4c2c29f0425bcff21f60d9ae3f0a1b324837ca8151152529e4d53b645dc",
+            "alignment_revision": "sha256:a657df6c361d148c384c13404d14d345806da9da9c49df84d07ee021dc6dbd61"
+          }
+        },
+        {
+          "ref": "28",
+          "targets": {
+            "source_revision": "sha256:95f906cd731d9db9e89a4be06d58763e3b1a78a3ec9040354a7e868889a58393",
+            "translation_revision": "sha256:2eeb42db605a62c474c20d093ccfc1c18b58afb3ab2613d838eed38d2ed60000",
+            "alignment_revision": "sha256:154f04c584084e7abf65ea6e011bb4f45b77e84f033958f4ce648fddf86eb1ac"
+          }
+        },
+        {
+          "ref": "29",
+          "targets": {
+            "source_revision": "sha256:441b4c16c32378672e1bba6be6e7fb753fa37c932bbe589e31b2176a3ad690c3",
+            "translation_revision": "sha256:64fdfba109b791c85eba7b9d4d85eb5366384d1119732c5d2ab2a614b69b6df5",
+            "alignment_revision": "sha256:48442f87e5c28ad5c7a7271e9e8ab962a0750211a18fcbbd8346071bdadbd261"
+          }
+        },
+        {
+          "ref": "30",
+          "targets": {
+            "source_revision": "sha256:1fc53d56092488921207c7324ace2e26b54d9c37f1d2d08912063a24e12ef9ec",
+            "translation_revision": "sha256:2c5815d4745ff844718033cef5ba34ea3167cccd62f4c7a04872f8cf9c73f94f",
+            "alignment_revision": "sha256:1945153660f08f9bc7569d3e7546757e246733c14862bf25e33aa0a8d085b2bc"
+          }
+        },
+        {
+          "ref": "31",
+          "targets": {
+            "source_revision": "sha256:7712df030c2565c7b2fbf3a3802e8a47a978a68610b14c9dc47c1f544e50307d",
+            "translation_revision": "sha256:6695d3e1a2fc80f580452b4502d10d6ff88e8616b470de3fa07a32c71a836da2",
+            "alignment_revision": "sha256:fa9ed0e4fadec1072dcfd3b10db97bba9d1a4ed9c44e36a9b132df51cf0a2e37"
+          }
+        },
+        {
+          "ref": "32",
+          "targets": {
+            "source_revision": "sha256:b707046d33692186f62a8c0dc7fa4c03cbb8a3003a9d98f8d569e7e758fede45",
+            "translation_revision": "sha256:946e583b043ccbdd220feb6bdb1aea71e495d2481e65ba9c2ad42ba3e08a0244",
+            "alignment_revision": "sha256:f52337cd8fe1483f5bc59b4e440db47488210d53d599db80c2f475326080d3ec"
+          }
+        },
+        {
+          "ref": "33",
+          "targets": {
+            "source_revision": "sha256:9c0569ade86895620cb09255f5c5d90711e7ce966db1ec755a72c4ff48646e98",
+            "translation_revision": "sha256:a53cc32dc19bf44f8956f880b802373319232eae4c33026aa7ba03e8e6833be6",
+            "alignment_revision": "sha256:956362257e968e9830fdd3dc874cbb720a5b0bb6d469ac9984f4f3cb2525b30c"
+          }
+        },
+        {
+          "ref": "34",
+          "targets": {
+            "source_revision": "sha256:a4a379aebe0af122519669ee12e1a0a85138c290353950b4d317979423fcb3bb",
+            "translation_revision": "sha256:d6e2eb08e6f4b59904396cfdda056841588c5f89fe86e5bab1e83fdaf4e29715",
+            "alignment_revision": "sha256:237473afb218456e9544350018eb467a35c9aed4c2ba966df1e1e1a0db6f3996"
+          }
+        },
+        {
+          "ref": "35",
+          "targets": {
+            "source_revision": "sha256:7417b8d2340cf02ecda4b072b3182c327a2ccb591d8b62c596d92459743fa139",
+            "translation_revision": "sha256:208874ea0edf2ae1d579d81787cb4b602966f6204bb8e108b64987c3ef014114",
+            "alignment_revision": "sha256:743093a961409aa7db2ba2c08847247f866dce1eb8a8a4b7abbbdacc21a59c10"
+          }
+        },
+        {
+          "ref": "36",
+          "targets": {
+            "source_revision": "sha256:fe6c9ff3a5587e0bb8292c691ed40c33cf6b97696bba5a059af711f90549a0c6",
+            "translation_revision": "sha256:b24efd4d9b103ffa1cadd1bcd8166d459d1930a3539aab34bc4944ec2ce660cb",
+            "alignment_revision": "sha256:5d2652a5c6f273cb95268de3ea8897bf8ffb6bd63cda001f8e3b6a5b7fa47d3c"
+          }
+        },
+        {
+          "ref": "37",
+          "targets": {
+            "source_revision": "sha256:5a06786b8b43a94ecaef301009bd5e982f816d73a7d5cb5c1167d2b4a165aab8",
+            "translation_revision": "sha256:438a7afaef3f3a5e0458606522fad9a867314505e794ca6a14532e760d785a9e",
+            "alignment_revision": "sha256:c6b7076f9f5d353adf66aa0384024e862b0b318be9153dd3dadd9aa4a428062d"
+          }
+        }
+      ]
+    }
+  ],
   "publication_status": "public_review_edition"
 }
